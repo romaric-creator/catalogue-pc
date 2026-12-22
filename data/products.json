@@ -1,0 +1,3599 @@
+[
+  {
+    "id": 1,
+    "nom": "Lenovo IdeaPad 320",
+    "categorie": "Laptop",
+    "image": "/images/lenovo-ideapad-320.webp",
+    "imageType": "laptop",
+    "prix": 145000,
+    "badge": "promo",
+    "specs": {
+      "Processeur": "Intel Core i5 8e G�n.",
+      "RAM": "8 Go DDR4",
+      "Stockage": "256 Go SSD",
+      "Ecran": "15.6\" HD 1366x768",
+      "Carte graphique": "GeForce 920MX 2 Go",
+      "OS": "Windows 10 Home"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 2,
+    "nom": "Fujitsu LifeBook U757",
+    "categorie": "Laptop Pro",
+    "image": "/images/fujitsu-lifebook-u757.jpg",
+    "imageType": "laptop",
+    "prix": 195000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5 8e G�n.",
+      "RAM": "8 Go DDR4",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\" FHD IPS Anti-reflet",
+      "Carte graphique": "Intel HD 620",
+      "Batterie": "50 Wh � 10h",
+      "OS": "Windows 10 Pro"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 3,
+    "nom": "Dell Inspiron 11 3000",
+    "categorie": "Laptop 2-en-1",
+    "image": "/images/dell-inspiron-11-white.jpg",
+    "imageType": "laptop",
+    "prix": 110000,
+    "badge": "new",
+    "specs": {
+      "Processeur": "Intel Pentium N4200",
+      "RAM": "4 Go DDR3",
+      "Stockage": "32 Go eMMC",
+      "Ecran": "11.6\" HD Tactile 2-en-1",
+      "Carte graphique": "Intel HD 505",
+      "Batterie": "32 Wh � 8h",
+      "OS": "Windows 10 S"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 4,
+    "nom": "MacBook Pro 2020 (i5)",
+    "categorie": "MacBook",
+    "image": "/images/macbook-pro-2020-i5.jpg",
+    "imageType": "mac",
+    "prix": 480000,
+    "badge": "popular",
+    "specs": {
+      "Processeur": "Intel Core i5 10e G�n.",
+      "RAM": "16 Go DDR4",
+      "Stockage": "512 Go SSD M.2",
+      "Ecran": "13.3\" Retina 2560x1600",
+      "Carte graphique": "Intel Iris Plus",
+      "OS": "macOS Big Sur"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 5,
+    "nom": "MacBook Pro 16\" M1 Pro",
+    "categorie": "MacBook",
+    "image": "/images/macbook-pro-16-m1.jpg",
+    "imageType": "mac",
+    "prix": 850000,
+    "badge": "new",
+    "specs": {
+      "Processeur": "Apple M1 Pro (10 coeurs)",
+      "RAM": "16 Go Unified",
+      "Stockage": "512 Go SSD M.2",
+      "Ecran": "16.2\" Liquid Retina XDR",
+      "Carte graphique": "GPU 16 coeurs",
+      "Batterie": "100 Wh � 21h",
+      "OS": "macOS Monterey"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 6,
+    "nom": "Dell Latitude 3190 2-en-1",
+    "categorie": "Laptop 2-en-1",
+    "image": "/images/dell-latitude-3190.jpg",
+    "imageType": "laptop",
+    "prix": 130000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Celeron N4100",
+      "RAM": "4 Go DDR4",
+      "Stockage": "128 Go eMMC",
+      "Ecran": "11.6\" HD Tactile 2-en-1",
+      "Carte graphique": "Intel UHD 600",
+      "Batterie": "42 Wh � 10h",
+      "OS": "Windows 10 Pro"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 7,
+    "nom": "Dell Latitude 7490",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7490.jpg",
+    "imageType": "laptop",
+    "prix": 215000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5-8350U",
+      "RAM": "8 Go DDR4",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\" FHD 1920x1080",
+      "Carte graphique": "Intel UHD 620",
+      "Batterie": "Webcam + Bluetooth",
+      "OS": "Windows 11 Pro"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 8,
+    "nom": "HP 17\" AMD A6",
+    "categorie": "Laptop",
+    "image": "/images/hp-17-amd.jpg",
+    "imageType": "laptop",
+    "prix": 150000,
+    "badge": "promo",
+    "specs": {
+      "Processeur": "AMD A6-9225",
+      "RAM": "8 Go DDR4",
+      "Stockage": "256 Go SSD",
+      "Ecran": "17.3\" HD+ 1600x900",
+      "Carte graphique": "AMD Radeon R4",
+      "OS": "Windows 10 Home"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 9,
+    "nom": "Dell Latitude E5570",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-e5570.jpg",
+    "imageType": "laptop",
+    "prix": 180000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5 6e G�n.",
+      "RAM": "8 Go DDR4",
+      "Stockage": "256 Go SSD NVMe",
+      "Ecran": "15.6\" FHD 1920x1080",
+      "Carte graphique": "Intel HD 520",
+      "Batterie": "56 Wh � 9h",
+      "OS": "Windows 10 Pro"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 10,
+    "nom": "Samsung Galaxy Tab A8",
+    "categorie": "Tablette",
+    "image": "/images/samsung-galaxy-tab-a8.jpg",
+    "imageType": "tablet",
+    "prix": 95000,
+    "badge": "new",
+    "specs": {
+      "Processeur": "Unisoc Tiger T618",
+      "RAM": "4 Go",
+      "Stockage": "64 Go + microSD",
+      "Ecran": "10.5\" TFT 1920x1200",
+      "Batterie": "7040 mAh � 12h",
+      "OS": "Android 13"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 11,
+    "nom": "iPad 9e G�n�ration",
+    "categorie": "Tablette",
+    "image": "/images/ipad-9e-g-n-ration.webp",
+    "imageType": "tablet",
+    "prix": 185000,
+    "badge": "popular",
+    "specs": {
+      "Processeur": "Apple A13 Bionic",
+      "RAM": "3 Go",
+      "Stockage": "64 Go",
+      "Ecran": "10.2\" Retina IPS",
+      "Batterie": "32.4 Wh � 10h",
+      "OS": "iPadOS 17"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 12,
+    "nom": "Lenovo Tab M10 Plus",
+    "categorie": "Tablette",
+    "image": "/images/lenovo-tab-m10-plus.png",
+    "imageType": "tablet",
+    "prix": 75000,
+    "badge": "promo",
+    "specs": {
+      "Processeur": "MediaTek Helio G80",
+      "RAM": "4 Go",
+      "Stockage": "128 Go + microSD",
+      "Ecran": "10.6\" IPS 2000x1200",
+      "Batterie": "7700 mAh � 12h",
+      "OS": "Android 12"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 13,
+    "nom": "MacBook Pro 15\"",
+    "categorie": "MacBook",
+    "image": "",
+    "imageType": "mac",
+    "prix": 400000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i7",
+      "RAM": "16 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "15\"",
+      "Touch Bar": "Oui",
+      "Touch ID": "Oui"
+    },
+    "refs": [
+      "MBP35"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 14,
+    "nom": "MacBook Pro 13\"",
+    "categorie": "MacBook",
+    "image": "/images/macbook-pro-13-mbp26.jpg",
+    "imageType": "mac",
+    "prix": 300000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "16 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "13\"",
+      "Touch Bar": "Oui",
+      "Touch ID": "Oui"
+    },
+    "refs": [
+      "MBP26",
+      "MBP39"
+    ],
+    "stock": 2
+  },
+  {
+    "id": 16,
+    "nom": "MacBook Pro 13\"",
+    "categorie": "MacBook",
+    "image": "/images/macbook-pro-13-mbp16.jpg",
+    "imageType": "mac",
+    "prix": 250000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "13\""
+    },
+    "refs": [
+      "MBP16",
+      "MBP28",
+      "MBP30"
+    ],
+    "stock": 3
+  },
+  {
+    "id": 19,
+    "nom": "MacBook Pro 13\"",
+    "categorie": "MacBook",
+    "image": "/images/macbook-pro-13-mbp02.jpg",
+    "imageType": "mac",
+    "prix": 200000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "13\""
+    },
+    "refs": [
+      "MBP02"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 20,
+    "nom": "Dell Precision 5540 15\"",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-precision-5540-15-lt93.jpg",
+    "imageType": "laptop",
+    "prix": 450000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i9",
+      "RAM": "32 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "15\"",
+      "Carte graphique": "NVIDIA Quadro T2000 4 Go + Intel UHD 630 1 Go",
+      "GPU": "2 GPU"
+    },
+    "refs": [
+      "LT93"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 21,
+    "nom": "Dell Precision 5540 15\"",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-precision-5540-15-lt99.png",
+    "imageType": "laptop",
+    "prix": 400000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i9",
+      "RAM": "16 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "15\"",
+      "Carte graphique": "NVIDIA Quadro T2000 4 Go + Intel UHD 630 1 Go",
+      "GPU": "2 GPU"
+    },
+    "refs": [
+      "LT99"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 22,
+    "nom": "Dell Latitude 7420",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7420-lt126.png",
+    "imageType": "laptop",
+    "prix": 350000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i7",
+      "RAM": "16 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT126"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 23,
+    "nom": "Dell Latitude 7420",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7420-lt135.png",
+    "imageType": "laptop",
+    "prix": 350000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i7",
+      "RAM": "16 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT135"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 24,
+    "nom": "Dell Latitude 7400",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7400-lt98.png",
+    "imageType": "laptop",
+    "prix": 350000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i7",
+      "RAM": "16 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT98"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 25,
+    "nom": "Dell Latitude 7420",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7420-lt170.png",
+    "imageType": "laptop",
+    "prix": 300000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "16 Go",
+      "Stockage": "512 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT170"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 26,
+    "nom": "Dell Latitude 3310",
+    "categorie": "Laptop",
+    "image": "/images/dell-latitude-3310-lt101.png",
+    "imageType": "laptop",
+    "prix": 250000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "13.3\" Tactile"
+    },
+    "refs": [
+      "LT101",
+      "LT103",
+      "LT104"
+    ],
+    "stock": 3
+  },
+  {
+    "id": 29,
+    "nom": "Dell Latitude 7400",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7400-lt105.png",
+    "imageType": "laptop",
+    "prix": 250000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT105",
+      "LT90",
+      "LT96"
+    ],
+    "stock": 3
+  },
+  {
+    "id": 30,
+    "nom": "Dell Latitude 7420",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7420-lt118.png",
+    "imageType": "laptop",
+    "prix": 250000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT118"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 33,
+    "nom": "Dell Latitude 7490",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7490-lt76.jpg",
+    "imageType": "laptop",
+    "prix": 175000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT76",
+      "LT82",
+      "LT83",
+      "LT86"
+    ],
+    "stock": 4
+  },
+  {
+    "id": 37,
+    "nom": "Dell Latitude 7470",
+    "categorie": "Laptop Pro",
+    "image": "/images/dell-latitude-7470-lt07.jpg",
+    "imageType": "laptop",
+    "prix": 150000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "256 Go SSD",
+      "Ecran": "14\""
+    },
+    "refs": [
+      "LT07"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 38,
+    "nom": "Dell Latitude E6320",
+    "categorie": "Laptop",
+    "image": "/images/dell-latitude-e6320-lt30.jpg",
+    "imageType": "laptop",
+    "prix": 100000,
+    "badge": null,
+    "specs": {
+      "Processeur": "Intel Core i5",
+      "RAM": "8 Go",
+      "Stockage": "128 Go SSD",
+      "Ecran": "13.3\""
+    },
+    "refs": [
+      "LT30"
+    ],
+    "stock": 1
+  },
+  {
+    "id": 1099,
+    "nom": "Chargeur Canal+",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1184,
+    "nom": "Souris sans fil",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1188,
+    "nom": "Stikers Azerty Claviers Stickers",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1196,
+    "nom": "Multiplicateur de port USB 4 PORT",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1207,
+    "nom": "Adaptateur",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 20
+  },
+  {
+    "id": 1209,
+    "nom": "Clavier Destop Neuf Clavier Desktop Neuf",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1210,
+    "nom": "Clavier",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1217,
+    "nom": "Cordon Usb Data Android",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1218,
+    "nom": "Clavier Sans Fil",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1219,
+    "nom": "Cordon Samsung Cordon Usb-Samsung",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1221,
+    "nom": "CORDON USB DATA Type C-Type C",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1225,
+    "nom": "Housse Laptop",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1234,
+    "nom": "Souris Sans Fil",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1235,
+    "nom": "Chargeur 5V",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1236,
+    "nom": "Tv Box",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1237,
+    "nom": "Modem",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1247,
+    "nom": "Cordon Hoco Iphone",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 12
+  },
+  {
+    "id": 1248,
+    "nom": "Cordon Oraimo Iphone",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1249,
+    "nom": "Cordon Hoco Type C",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1251,
+    "nom": "Cordon Type C / Iphone Cordon Type C/ Iphone",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1254,
+    "nom": "Laptop Stand",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1256,
+    "nom": "Pointeur Logitech",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1259,
+    "nom": "Cle Usb Calus 64 Go",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1269,
+    "nom": "Ecouteurs Y22",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1273,
+    "nom": "Mutiplicateur De Port Usb 07 Port Multiplicateur De Port Usb 07 Port",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1274,
+    "nom": "Clavier Sans Fil Avec Souris",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1275,
+    "nom": "Dell Tapis Souris",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1276,
+    "nom": "Pochette",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1277,
+    "nom": "Chargeur Asus 3310",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1278,
+    "nom": "Chargeur Asus Bout Carre",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1279,
+    "nom": "Chargeur Hp Bout Escalier",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1280,
+    "nom": "Chargeur Hp Bout Jaune",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1281,
+    "nom": "Chargeur Ibm 16V",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1282,
+    "nom": "Chargeur Macbook L",
+    "categorie": "Accessoire",
+    "image": "/images/macbook-pro-13-mbp02.jpg",
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1283,
+    "nom": "Chargeur 12V D'Origine",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1284,
+    "nom": "Papier Paint",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1286,
+    "nom": "cle usb calus",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1289,
+    "nom": "d7 mini bafle",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1290,
+    "nom": "4 com ps",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1291,
+    "nom": "calus cle usb3",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1292,
+    "nom": "faster cle usb",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1293,
+    "nom": "hoco chargeur carre iphone",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1295,
+    "nom": "chargeur laptop universel",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1297,
+    "nom": "support tv led",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1298,
+    "nom": "cle usb calus",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1303,
+    "nom": "como star",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 8
+  },
+  {
+    "id": 1304,
+    "nom": "Casque Pg580",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1305,
+    "nom": "Casque Chat",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1306,
+    "nom": "ampoule rechargeable new emergency",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1307,
+    "nom": "lunette blutooth wriess",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1309,
+    "nom": "chargeur type c oraimo",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1310,
+    "nom": "cle usb 16 giga calus",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1140,
+    "nom": "Écouteurs Oraimo",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1141,
+    "nom": "Écouteurs iPhone",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1143,
+    "nom": "Écouteurs vrac",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1195,
+    "nom": "Ecouteur Samsung AKG",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1198,
+    "nom": "Casque P9",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1203,
+    "nom": "Airpods",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1212,
+    "nom": "Ecouteurs Samsung Type C",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1214,
+    "nom": "Airpod",
+    "categorie": "Audio",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1174,
+    "nom": "Batterie iTel petit model",
+    "categorie": "Batterie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1175,
+    "nom": "Batterie iTel 15FI",
+    "categorie": "Batterie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1176,
+    "nom": "Batterie iTel 25BI BATTERIE ITEL 25 BI GRAND MODEL",
+    "categorie": "Batterie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1178,
+    "nom": "Batterie Tecno Petit Model",
+    "categorie": "Batterie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 8
+  },
+  {
+    "id": 1179,
+    "nom": "Batterie Samsung 12.6 WH",
+    "categorie": "Batterie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1239,
+    "nom": "Piles Ag1",
+    "categorie": "Batterie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1068,
+    "nom": "Chargeur Dell Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1070,
+    "nom": "Chargeur Dell Type-C",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1071,
+    "nom": "Chargeur Dell GB 6A et 9A",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1075,
+    "nom": "Chargeur Lenovo Type-C",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1077,
+    "nom": "Chargeur Lenovo BR",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1078,
+    "nom": "Chargeur Lenovo Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1079,
+    "nom": "Chargeur HP Bout bleu 3 et 4A",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1081,
+    "nom": "Chargeur HP GB 6 et 9A",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1083,
+    "nom": "Chargeur Acer Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1084,
+    "nom": "Chargeur Acer Normal",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1085,
+    "nom": "Chargeur Asus Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1086,
+    "nom": "Chargeur Toshiba",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1087,
+    "nom": "Chargeur Samsung",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1088,
+    "nom": "Chargeur Sony",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1089,
+    "nom": "Chargeur Surface Pro",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1090,
+    "nom": "Chargeur 12V Carton Chargeur 12V 2A",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1092,
+    "nom": "Chargeur 5V D'ORIGINE",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1216,
+    "nom": "CHARGEUR HP Gros Bout",
+    "categorie": "Chargeur PC",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1095,
+    "nom": "Chargeur Huawei 88W",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1096,
+    "nom": "Chargeur Huawei 88W (vrac)",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1098,
+    "nom": "Chargeur PB",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1100,
+    "nom": "Chargeur Oraimo Fast USB-Type-C",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1102,
+    "nom": "Chargeur Oraimo Fast USB-Android",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1186,
+    "nom": "Chargeur Hoco",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1242,
+    "nom": "Chargeur Android Oraimo",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1243,
+    "nom": "Chargeur Android Type C Oraimo",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 6
+  },
+  {
+    "id": 1244,
+    "nom": "Chargeur Android Type C/Iphone",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1245,
+    "nom": "Chargeur Type C/Iphone Chargeur Type C/ Iphone",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1246,
+    "nom": "Chargeur Samsung Type C",
+    "categorie": "Chargeur Tel",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1103,
+    "nom": "Câble HDMI 1,5m",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1105,
+    "nom": "Câble HDMI 5m",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1106,
+    "nom": "Câble VGA",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1107,
+    "nom": "Câble Display Port",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1108,
+    "nom": "Adaptateur Hdmi/Vga",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1109,
+    "nom": "Adaptateur Vga/Hdmi",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1110,
+    "nom": "Adaptateur Display/Vga",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1111,
+    "nom": "Adaptateur USB/HDMI",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1112,
+    "nom": "Adaptateur TYPE C/HDTV 3-en-1 Type-C/HDTV 3 EN 1",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1113,
+    "nom": "Adaptateur HDMI-USB",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1114,
+    "nom": "Adaptateur Simple simple",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 10
+  },
+  {
+    "id": 1115,
+    "nom": "Câble Desktop Original",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1116,
+    "nom": "Câble Laptop Original",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1117,
+    "nom": "Câble Laptop Copie",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 6
+  },
+  {
+    "id": 1122,
+    "nom": "Câble AV 2en1 Type 1",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1125,
+    "nom": "Câble AV 3en1 Cable AV 3en1",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1126,
+    "nom": "Câble ANI",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1127,
+    "nom": "Câble Radio",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 9
+  },
+  {
+    "id": 1129,
+    "nom": "Câble Réseau Sertit 5M",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1130,
+    "nom": "Adaptateur OTG Android",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1190,
+    "nom": "Cordon 3.0",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1192,
+    "nom": "Adaptateur video USB vers HDMI",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1193,
+    "nom": "IMPRIMANTE CABLE 1.5m",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1194,
+    "nom": "IMPRIMENTE cable 5m",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1197,
+    "nom": "Adaptateur OTG type-C",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1199,
+    "nom": "cable video 3 en 1",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1211,
+    "nom": "IMPRIMANTE CABLE 3m",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1224,
+    "nom": "Cable jack",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1229,
+    "nom": "Cable Hoco Android",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1230,
+    "nom": "Hoco Type C",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1231,
+    "nom": "Cable Hoco Iphone",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1232,
+    "nom": "Cable Hdtv Hdtv",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1262,
+    "nom": "Adaptateur Display/Hdmi",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1264,
+    "nom": "Cable Reseau Sertit 10M",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1265,
+    "nom": "Cable Reseau Sertit 1.5M",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1266,
+    "nom": "Cable Imprimante 3M",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1267,
+    "nom": "Cable Imprimante 1.5M",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1268,
+    "nom": "Cable Imprimante 5M",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1270,
+    "nom": "Cable Video 3 En 3",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1271,
+    "nom": "Cable 2.0 Hors Carton",
+    "categorie": "Câble/Vidéo",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1147,
+    "nom": "Manette PS2",
+    "categorie": "Gaming",
+    "image": null,
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1148,
+    "nom": "Manette PS3",
+    "categorie": "Gaming",
+    "image": null,
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1149,
+    "nom": "Manette PS4",
+    "categorie": "Gaming",
+    "image": null,
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1043,
+    "nom": "Mini Clavier",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1044,
+    "nom": "Clavier Flexible",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1046,
+    "nom": "Souris Brocante Souris Occasion",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1047,
+    "nom": "Souris Vrac",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1048,
+    "nom": "Souris Neuve HP",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1051,
+    "nom": "Support Laptop",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 7
+  },
+  {
+    "id": 1052,
+    "nom": "Webcam",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1053,
+    "nom": "Connecteur RJ45",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1054,
+    "nom": "Boitier Disque Dur 2.0",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1055,
+    "nom": "Boitier Disque Dur 3.0",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1056,
+    "nom": "Clé WiFi wifi bleuetooth",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1057,
+    "nom": "Cle Wifi Antenne",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1058,
+    "nom": "Testeur Cable Reseau",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1060,
+    "nom": "Protection Clavier",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1061,
+    "nom": "Manchons",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 44
+  },
+  {
+    "id": 1062,
+    "nom": "Carte Graphique",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1063,
+    "nom": "Glasse téléphone GLASSE",
+    "categorie": "Informatique",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 18
+  },
+  {
+    "id": 1002,
+    "nom": "Laptop HP",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1003,
+    "nom": "Laptop Asus",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1004,
+    "nom": "Apple Macbook 2015",
+    "categorie": "Laptop",
+    "image": "/images/macbook-pro-13-mbp02.jpg",
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1005,
+    "nom": "Mini Desktop",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "Processeur": "core i 5 10 generation",
+      "RAM": "8 Go",
+      "Stockage": "128 Go",
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1006,
+    "nom": "Vidéoprojecteur",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1008,
+    "nom": "Laptop Dell 14 pouces",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1009,
+    "nom": "Apple Macbook 2017 - 13,3 pouces",
+    "categorie": "Laptop",
+    "image": "/images/macbook-pro-13-mbp02.jpg",
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 8
+  },
+  {
+    "id": 1010,
+    "nom": "Apple Macbook 2020 - 13,3 pouces",
+    "categorie": "Laptop",
+    "image": "/images/macbook-pro-13-mbp02.jpg",
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1011,
+    "nom": "Laptop Medion 15 pouces",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1012,
+    "nom": "Laptop Dell 15 pouces",
+    "categorie": "Laptop",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1064,
+    "nom": "Moniteur 17 pouces",
+    "categorie": "Moniteur",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1066,
+    "nom": "Moniteur 24 pouces",
+    "categorie": "Moniteur",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1067,
+    "nom": "Moniteur 24 pouces sans bordures",
+    "categorie": "Moniteur",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1151,
+    "nom": "Telecommande Canal+",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1152,
+    "nom": "Telecommande Lg",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1153,
+    "nom": "Telecommande Digisat",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1154,
+    "nom": "Télécommande Universelle",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1156,
+    "nom": "Telecommande Hisense",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1157,
+    "nom": "Telecommande Nd",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1158,
+    "nom": "Combo TV",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1160,
+    "nom": "Port Carte Mémoire USB Grand Modèle",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1215,
+    "nom": "Cle Bluetooth Wifi",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1255,
+    "nom": "Webcam",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1263,
+    "nom": "Baffle D7",
+    "categorie": "Multimédia",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1183,
+    "nom": "Multimètre",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 8
+  },
+  {
+    "id": 1189,
+    "nom": "Fer a soudé",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1161,
+    "nom": "Pile CMOS 2032",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1162,
+    "nom": "Pile CMOS 2025",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1163,
+    "nom": "Pile 9V",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 9
+  },
+  {
+    "id": 1164,
+    "nom": "Pile Bouton LR44",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1165,
+    "nom": "Pile Bouton LR1130",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 7
+  },
+  {
+    "id": 1166,
+    "nom": "Pile Bouton LR626",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1167,
+    "nom": "Pile Bouton LR41W",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 8
+  },
+  {
+    "id": 1168,
+    "nom": "Pile Bouton LR62W",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1169,
+    "nom": "Pile Kodak/Toceba Toceba",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 35
+  },
+  {
+    "id": 1170,
+    "nom": "Pile Duracell Grand Modèle",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1171,
+    "nom": "Pile Duracell Petit Modèle",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1172,
+    "nom": "Pile 10 éléments Vrac Petit Modèle",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 52
+  },
+  {
+    "id": 1173,
+    "nom": "Pile 10 éléments Vrac Grand Modèle",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 7
+  },
+  {
+    "id": 1238,
+    "nom": "Piles  Ag3 Piles Ag3",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 8
+  },
+  {
+    "id": 1241,
+    "nom": "Piles Tocebal",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 21
+  },
+  {
+    "id": 1180,
+    "nom": "Rallonge PowerMax",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1181,
+    "nom": "Rallonge Simple 3 prises",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1182,
+    "nom": "Rallonge Simple 4 prises",
+    "categorie": "Accessoire",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1037,
+    "nom": "Clé USB FASTER 2 GO CLE USB FASTER 2 GO",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1038,
+    "nom": "Clé USB FASTER 4 GO CLE USB FASTER 4 GO",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1041,
+    "nom": "Clé USB 32 Go",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1042,
+    "nom": "Clé USB 64 Go",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1191,
+    "nom": "Cordon 2.0",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1228,
+    "nom": "Cle Usb Sandisk 8Go",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1261,
+    "nom": "Cle Usb Calus 16 Go",
+    "categorie": "Stockage",
+    "image": null,
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1131,
+    "nom": "Power Bank ORAIMO 10 000 mAh",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1133,
+    "nom": "Cordon USB 2A Type-C",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 5
+  },
+  {
+    "id": 1134,
+    "nom": "Cordon USB 2A Android",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 3
+  },
+  {
+    "id": 1135,
+    "nom": "Cordon USB 2A iPhone",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1136,
+    "nom": "Cordon Fast Charge Type-C vers Type-C",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 4
+  },
+  {
+    "id": 1137,
+    "nom": "Cordon Fast Charge USB-IPhone",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 7
+  },
+  {
+    "id": 1138,
+    "nom": "Data Cable Set",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1213,
+    "nom": "Power Bank Denis",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1220,
+    "nom": "Cordon Fast Charge USB-Android et Type C",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 2
+  },
+  {
+    "id": 1252,
+    "nom": "Powerbank Calus 10500 Ma",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  },
+  {
+    "id": 1253,
+    "nom": "Powerbank Ts 10000 Ma",
+    "categorie": "Téléphonie",
+    "image": null,
+    "imageType": "laptop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [],
+    "stock": 1
+  }
+]
