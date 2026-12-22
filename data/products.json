@@ -560,7 +560,7 @@
     "nom": "Chargeur Canal+",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -574,7 +574,7 @@
     "nom": "Souris sans fil",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -588,7 +588,7 @@
     "nom": "Stikers Azerty Claviers Stickers",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -602,7 +602,7 @@
     "nom": "Multiplicateur de port USB 4 PORT",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -616,7 +616,7 @@
     "nom": "Adaptateur",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -630,7 +630,7 @@
     "nom": "Clavier Destop Neuf Clavier Desktop Neuf",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -644,7 +644,7 @@
     "nom": "Clavier",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -658,7 +658,7 @@
     "nom": "Cordon Usb Data Android",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -672,7 +672,7 @@
     "nom": "Clavier Sans Fil",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -686,7 +686,7 @@
     "nom": "Cordon Samsung Cordon Usb-Samsung",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -700,7 +700,7 @@
     "nom": "CORDON USB DATA Type C-Type C",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -714,7 +714,7 @@
     "nom": "Housse Laptop",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -728,7 +728,7 @@
     "nom": "Souris Sans Fil",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -742,7 +742,7 @@
     "nom": "Chargeur 5V",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -756,7 +756,7 @@
     "nom": "Tv Box",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -770,7 +770,7 @@
     "nom": "Modem",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -784,7 +784,7 @@
     "nom": "Cordon Hoco Iphone",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -798,7 +798,7 @@
     "nom": "Cordon Oraimo Iphone",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -812,7 +812,7 @@
     "nom": "Cordon Hoco Type C",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -826,7 +826,7 @@
     "nom": "Cordon Type C / Iphone Cordon Type C/ Iphone",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -840,7 +840,7 @@
     "nom": "Laptop Stand",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -854,7 +854,7 @@
     "nom": "Pointeur Logitech",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -868,7 +868,7 @@
     "nom": "Cle Usb Calus 64 Go",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -882,7 +882,7 @@
     "nom": "Ecouteurs Y22",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -896,7 +896,7 @@
     "nom": "Mutiplicateur De Port Usb 07 Port Multiplicateur De Port Usb 07 Port",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -910,7 +910,7 @@
     "nom": "Clavier Sans Fil Avec Souris",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -924,7 +924,7 @@
     "nom": "Dell Tapis Souris",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -938,7 +938,7 @@
     "nom": "Pochette",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -952,7 +952,7 @@
     "nom": "Chargeur Asus 3310",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -966,7 +966,7 @@
     "nom": "Chargeur Asus Bout Carre",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -980,7 +980,7 @@
     "nom": "Chargeur Hp Bout Escalier",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -994,7 +994,7 @@
     "nom": "Chargeur Hp Bout Jaune",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1008,7 +1008,7 @@
     "nom": "Chargeur Ibm 16V",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1022,7 +1022,7 @@
     "nom": "Chargeur Macbook L",
     "categorie": "Accessoire",
     "image": "/images/macbook-pro-13-mbp02.jpg",
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1036,7 +1036,7 @@
     "nom": "Chargeur 12V D'Origine",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1050,7 +1050,7 @@
     "nom": "Papier Paint",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1064,7 +1064,7 @@
     "nom": "cle usb calus",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1078,7 +1078,7 @@
     "nom": "d7 mini bafle",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1092,7 +1092,7 @@
     "nom": "4 com ps",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1106,7 +1106,7 @@
     "nom": "calus cle usb3",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1120,7 +1120,7 @@
     "nom": "faster cle usb",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1134,7 +1134,7 @@
     "nom": "hoco chargeur carre iphone",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1148,7 +1148,7 @@
     "nom": "chargeur laptop universel",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1162,7 +1162,7 @@
     "nom": "support tv led",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1176,7 +1176,7 @@
     "nom": "cle usb calus",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1190,7 +1190,7 @@
     "nom": "como star",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1204,7 +1204,7 @@
     "nom": "Casque Pg580",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1218,7 +1218,7 @@
     "nom": "Casque Chat",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1232,7 +1232,7 @@
     "nom": "ampoule rechargeable new emergency",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1246,7 +1246,7 @@
     "nom": "lunette blutooth wriess",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1260,7 +1260,7 @@
     "nom": "chargeur type c oraimo",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1274,7 +1274,7 @@
     "nom": "cle usb 16 giga calus",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1288,7 +1288,7 @@
     "nom": "Écouteurs Oraimo",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1302,7 +1302,7 @@
     "nom": "Écouteurs iPhone",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1316,7 +1316,7 @@
     "nom": "Écouteurs vrac",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1330,7 +1330,7 @@
     "nom": "Ecouteur Samsung AKG",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1344,7 +1344,7 @@
     "nom": "Casque P9",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1358,7 +1358,7 @@
     "nom": "Airpods",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1372,7 +1372,7 @@
     "nom": "Ecouteurs Samsung Type C",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1386,7 +1386,7 @@
     "nom": "Airpod",
     "categorie": "Audio",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1400,7 +1400,7 @@
     "nom": "Batterie iTel petit model",
     "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1414,7 +1414,7 @@
     "nom": "Batterie iTel 15FI",
     "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1428,7 +1428,7 @@
     "nom": "Batterie iTel 25BI BATTERIE ITEL 25 BI GRAND MODEL",
     "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1442,7 +1442,7 @@
     "nom": "Batterie Tecno Petit Model",
     "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1456,7 +1456,7 @@
     "nom": "Batterie Samsung 12.6 WH",
     "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1470,7 +1470,7 @@
     "nom": "Piles Ag1",
     "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1484,7 +1484,7 @@
     "nom": "Chargeur Dell Petit Bout",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1498,7 +1498,7 @@
     "nom": "Chargeur Dell Type-C",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1512,7 +1512,7 @@
     "nom": "Chargeur Dell GB 6A et 9A",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1526,7 +1526,7 @@
     "nom": "Chargeur Lenovo Type-C",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1540,7 +1540,7 @@
     "nom": "Chargeur Lenovo BR",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1554,7 +1554,7 @@
     "nom": "Chargeur Lenovo Petit Bout",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1568,7 +1568,7 @@
     "nom": "Chargeur HP Bout bleu 3 et 4A",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1582,7 +1582,7 @@
     "nom": "Chargeur HP GB 6 et 9A",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1596,7 +1596,7 @@
     "nom": "Chargeur Acer Petit Bout",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1610,7 +1610,7 @@
     "nom": "Chargeur Acer Normal",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1624,7 +1624,7 @@
     "nom": "Chargeur Asus Petit Bout",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1638,7 +1638,7 @@
     "nom": "Chargeur Toshiba",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1652,7 +1652,7 @@
     "nom": "Chargeur Samsung",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1666,7 +1666,7 @@
     "nom": "Chargeur Sony",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1680,7 +1680,7 @@
     "nom": "Chargeur Surface Pro",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1694,7 +1694,7 @@
     "nom": "Chargeur 12V Carton Chargeur 12V 2A",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1708,7 +1708,7 @@
     "nom": "Chargeur 5V D'ORIGINE",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1722,7 +1722,7 @@
     "nom": "CHARGEUR HP Gros Bout",
     "categorie": "Chargeur PC",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1736,7 +1736,7 @@
     "nom": "Chargeur Huawei 88W",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1750,7 +1750,7 @@
     "nom": "Chargeur Huawei 88W (vrac)",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1764,7 +1764,7 @@
     "nom": "Chargeur PB",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1778,7 +1778,7 @@
     "nom": "Chargeur Oraimo Fast USB-Type-C",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1792,7 +1792,7 @@
     "nom": "Chargeur Oraimo Fast USB-Android",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1806,7 +1806,7 @@
     "nom": "Chargeur Hoco",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1820,7 +1820,7 @@
     "nom": "Chargeur Android Oraimo",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1834,7 +1834,7 @@
     "nom": "Chargeur Android Type C Oraimo",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1848,7 +1848,7 @@
     "nom": "Chargeur Android Type C/Iphone",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1862,7 +1862,7 @@
     "nom": "Chargeur Type C/Iphone Chargeur Type C/ Iphone",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1876,7 +1876,7 @@
     "nom": "Chargeur Samsung Type C",
     "categorie": "Chargeur Tel",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "charger",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1890,7 +1890,7 @@
     "nom": "Câble HDMI 1,5m",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1904,7 +1904,7 @@
     "nom": "Câble HDMI 5m",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1918,7 +1918,7 @@
     "nom": "Câble VGA",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1932,7 +1932,7 @@
     "nom": "Câble Display Port",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1946,7 +1946,7 @@
     "nom": "Adaptateur Hdmi/Vga",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1960,7 +1960,7 @@
     "nom": "Adaptateur Vga/Hdmi",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1974,7 +1974,7 @@
     "nom": "Adaptateur Display/Vga",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -1988,7 +1988,7 @@
     "nom": "Adaptateur USB/HDMI",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2002,7 +2002,7 @@
     "nom": "Adaptateur TYPE C/HDTV 3-en-1 Type-C/HDTV 3 EN 1",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2016,7 +2016,7 @@
     "nom": "Adaptateur HDMI-USB",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2030,7 +2030,7 @@
     "nom": "Adaptateur Simple simple",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2044,7 +2044,7 @@
     "nom": "Câble Desktop Original",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2058,7 +2058,7 @@
     "nom": "Câble Laptop Original",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2072,7 +2072,7 @@
     "nom": "Câble Laptop Copie",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2086,7 +2086,7 @@
     "nom": "Câble AV 2en1 Type 1",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2100,7 +2100,7 @@
     "nom": "Câble AV 3en1 Cable AV 3en1",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2114,7 +2114,7 @@
     "nom": "Câble ANI",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2128,7 +2128,7 @@
     "nom": "Câble Radio",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2142,7 +2142,7 @@
     "nom": "Câble Réseau Sertit 5M",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2156,7 +2156,7 @@
     "nom": "Adaptateur OTG Android",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2170,7 +2170,7 @@
     "nom": "Cordon 3.0",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2184,7 +2184,7 @@
     "nom": "Adaptateur video USB vers HDMI",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2198,7 +2198,7 @@
     "nom": "IMPRIMANTE CABLE 1.5m",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2212,7 +2212,7 @@
     "nom": "IMPRIMENTE cable 5m",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2226,7 +2226,7 @@
     "nom": "Adaptateur OTG type-C",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2240,7 +2240,7 @@
     "nom": "cable video 3 en 1",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2254,7 +2254,7 @@
     "nom": "IMPRIMANTE CABLE 3m",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2268,7 +2268,7 @@
     "nom": "Cable jack",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2282,7 +2282,7 @@
     "nom": "Cable Hoco Android",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2296,7 +2296,7 @@
     "nom": "Hoco Type C",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2310,7 +2310,7 @@
     "nom": "Cable Hoco Iphone",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2324,7 +2324,7 @@
     "nom": "Cable Hdtv Hdtv",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2338,7 +2338,7 @@
     "nom": "Adaptateur Display/Hdmi",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2352,7 +2352,7 @@
     "nom": "Cable Reseau Sertit 10M",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2366,7 +2366,7 @@
     "nom": "Cable Reseau Sertit 1.5M",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2380,7 +2380,7 @@
     "nom": "Cable Imprimante 3M",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2394,7 +2394,7 @@
     "nom": "Cable Imprimante 1.5M",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2408,7 +2408,7 @@
     "nom": "Cable Imprimante 5M",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2422,7 +2422,7 @@
     "nom": "Cable Video 3 En 3",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2436,7 +2436,7 @@
     "nom": "Cable 2.0 Hors Carton",
     "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2873,7 +2873,7 @@
     "nom": "Moniteur 17 pouces",
     "categorie": "Moniteur",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "monitor",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2887,7 +2887,7 @@
     "nom": "Moniteur 24 pouces",
     "categorie": "Moniteur",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "monitor",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2901,7 +2901,7 @@
     "nom": "Moniteur 24 pouces sans bordures",
     "categorie": "Moniteur",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "monitor",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2915,7 +2915,7 @@
     "nom": "Telecommande Canal+",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2929,7 +2929,7 @@
     "nom": "Telecommande Lg",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2943,7 +2943,7 @@
     "nom": "Telecommande Digisat",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2957,7 +2957,7 @@
     "nom": "Télécommande Universelle",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2971,7 +2971,7 @@
     "nom": "Telecommande Hisense",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2985,7 +2985,7 @@
     "nom": "Telecommande Nd",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -2999,7 +2999,7 @@
     "nom": "Combo TV",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3013,7 +3013,7 @@
     "nom": "Port Carte Mémoire USB Grand Modèle",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3027,7 +3027,7 @@
     "nom": "Cle Bluetooth Wifi",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3041,7 +3041,7 @@
     "nom": "Webcam",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3055,7 +3055,7 @@
     "nom": "Baffle D7",
     "categorie": "Multimédia",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3069,7 +3069,7 @@
     "nom": "Multimètre",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3083,7 +3083,7 @@
     "nom": "Fer a soudé",
     "categorie": "Accessoire",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3095,9 +3095,9 @@
   {
     "id": 1161,
     "nom": "Pile CMOS 2032",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3109,9 +3109,9 @@
   {
     "id": 1162,
     "nom": "Pile CMOS 2025",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3123,9 +3123,9 @@
   {
     "id": 1163,
     "nom": "Pile 9V",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3137,9 +3137,9 @@
   {
     "id": 1164,
     "nom": "Pile Bouton LR44",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3151,9 +3151,9 @@
   {
     "id": 1165,
     "nom": "Pile Bouton LR1130",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3165,9 +3165,9 @@
   {
     "id": 1166,
     "nom": "Pile Bouton LR626",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3179,9 +3179,9 @@
   {
     "id": 1167,
     "nom": "Pile Bouton LR41W",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3193,9 +3193,9 @@
   {
     "id": 1168,
     "nom": "Pile Bouton LR62W",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3207,9 +3207,9 @@
   {
     "id": 1169,
     "nom": "Pile Kodak/Toceba Toceba",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3221,9 +3221,9 @@
   {
     "id": 1170,
     "nom": "Pile Duracell Grand Modèle",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3235,9 +3235,9 @@
   {
     "id": 1171,
     "nom": "Pile Duracell Petit Modèle",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3249,9 +3249,9 @@
   {
     "id": 1172,
     "nom": "Pile 10 éléments Vrac Petit Modèle",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3263,9 +3263,9 @@
   {
     "id": 1173,
     "nom": "Pile 10 éléments Vrac Grand Modèle",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3277,9 +3277,9 @@
   {
     "id": 1238,
     "nom": "Piles  Ag3 Piles Ag3",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3291,9 +3291,9 @@
   {
     "id": 1241,
     "nom": "Piles Tocebal",
-    "categorie": "Accessoire",
+    "categorie": "Batterie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3305,9 +3305,9 @@
   {
     "id": 1180,
     "nom": "Rallonge PowerMax",
-    "categorie": "Accessoire",
+    "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3319,9 +3319,9 @@
   {
     "id": 1181,
     "nom": "Rallonge Simple 3 prises",
-    "categorie": "Accessoire",
+    "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3333,9 +3333,9 @@
   {
     "id": 1182,
     "nom": "Rallonge Simple 4 prises",
-    "categorie": "Accessoire",
+    "categorie": "Câble/Vidéo",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3349,7 +3349,7 @@
     "nom": "Clé USB FASTER 2 GO CLE USB FASTER 2 GO",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3363,7 +3363,7 @@
     "nom": "Clé USB FASTER 4 GO CLE USB FASTER 4 GO",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3377,7 +3377,7 @@
     "nom": "Clé USB 32 Go",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3391,7 +3391,7 @@
     "nom": "Clé USB 64 Go",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3405,7 +3405,7 @@
     "nom": "Cordon 2.0",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3419,7 +3419,7 @@
     "nom": "Cle Usb Sandisk 8Go",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3433,7 +3433,7 @@
     "nom": "Cle Usb Calus 16 Go",
     "categorie": "Stockage",
     "image": null,
-    "imageType": "desktop",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3447,7 +3447,7 @@
     "nom": "Power Bank ORAIMO 10 000 mAh",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3461,7 +3461,7 @@
     "nom": "Cordon USB 2A Type-C",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3475,7 +3475,7 @@
     "nom": "Cordon USB 2A Android",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3489,7 +3489,7 @@
     "nom": "Cordon USB 2A iPhone",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3503,7 +3503,7 @@
     "nom": "Cordon Fast Charge Type-C vers Type-C",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3517,7 +3517,7 @@
     "nom": "Cordon Fast Charge USB-IPhone",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3531,7 +3531,7 @@
     "nom": "Data Cable Set",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3545,7 +3545,7 @@
     "nom": "Power Bank Denis",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3559,7 +3559,7 @@
     "nom": "Cordon Fast Charge USB-Android et Type C",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3573,7 +3573,7 @@
     "nom": "Powerbank Calus 10500 Ma",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {
@@ -3587,7 +3587,7 @@
     "nom": "Powerbank Ts 10000 Ma",
     "categorie": "Téléphonie",
     "image": null,
-    "imageType": "laptop",
+    "imageType": "phone",
     "prix": 0,
     "badge": null,
     "specs": {

@@ -17,6 +17,13 @@ export const SPEC_ICONS = {
   Ports: "I/O",
   Reseau: "NET",
   Consommation: "PWR",
+  État: "ÉTT",
+  Info: "NFO",
+  Mémoire: "MEM",
+  Capacité: "CAP",
+  Interface: "USB",
+  Résolution: "RES",
+  Taille: "SZ",
 };
 
 export const BADGES = {
