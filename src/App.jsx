@@ -87,7 +87,7 @@ export default function App() {
       </div>
 
       <footer className="footer">
-        <div className="footer-brand">Flexy <span>Tech</span></div>
+        <div className="footer-brand">Flexy<span>Store</span></div>
         <div className="footer-copy">&copy; 2026 — Tous droits réservés · Livraison partout au Bénin</div>
       </footer>
 

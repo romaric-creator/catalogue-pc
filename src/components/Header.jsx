@@ -12,7 +12,7 @@ export default function Header({ total, cartCount, onCartOpen, search, onSearch 
               </svg>
             </div>
             <div>
-              <h1>Flexy <span>Tech</span></h1>
+              <h1>Flexy<span>Store</span></h1>
               <p>{total} produits disponibles</p>
             </div>
           </div>
