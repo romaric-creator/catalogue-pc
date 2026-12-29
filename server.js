@@ -26,4 +26,6 @@ app.post("/api/products", (req, res) => {
   res.json({ ok: true, count: products.length });
 });
 
-app.listen(3001, () => console.log("API → http://localhost:3001"));
+const PORT = Number(process.env.PORT) || 3002;
+
+app.listen(PORT, () => console.log(`API → http://localhost:${PORT}`));

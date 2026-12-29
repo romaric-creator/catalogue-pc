@@ -212,15 +212,11 @@ const ILLUSTRATIONS = {
   multimedia: MultimediaSVG,
 };
 
-export default function ProductImage({ type, image, badge, badgeCls, badgeLabel }) {
+export default function ProductImage({ type, image, alt = "", className }) {
   const Illus = ILLUSTRATIONS[type] ?? AccessorySVG;
   return (
-    <div className="card-image">
-      {image
-        ? <img src={image} alt="" className="card-photo" />
-        : <Illus />
-      }
-      {badge && <span className={`badge ${badgeCls}`}>{badgeLabel}</span>}
+    <div className={`product-art flex h-full w-full items-center justify-center ${className || ""}`}>
+      {image ? <img src={image} alt={alt} loading="lazy" decoding="async" /> : <Illus />}
     </div>
   );
 }

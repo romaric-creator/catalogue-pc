@@ -237,7 +237,7 @@
     "id": 13,
     "nom": "MacBook Pro 15\"",
     "categorie": "MacBook",
-    "image": "",
+    "image": "/images/produits/13-macbook-pro-15.jpg",
     "imageType": "mac",
     "prix": 400000,
     "badge": null,
@@ -556,3044 +556,5395 @@
     "stock": 1
   },
   {
-    "id": 1099,
-    "nom": "Chargeur Canal+",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1184,
-    "nom": "Souris sans fil",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1188,
-    "nom": "Stikers Azerty Claviers Stickers",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1196,
-    "nom": "Multiplicateur de port USB 4 PORT",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1207,
-    "nom": "Adaptateur",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 20
-  },
-  {
-    "id": 1209,
-    "nom": "Clavier Destop Neuf Clavier Desktop Neuf",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1210,
-    "nom": "Clavier",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1217,
-    "nom": "Cordon Usb Data Android",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1218,
-    "nom": "Clavier Sans Fil",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1219,
-    "nom": "Cordon Samsung Cordon Usb-Samsung",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1221,
-    "nom": "CORDON USB DATA Type C-Type C",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1225,
-    "nom": "Housse Laptop",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1234,
-    "nom": "Souris Sans Fil",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1235,
-    "nom": "Chargeur 5V",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1236,
-    "nom": "Tv Box",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1237,
-    "nom": "Modem",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1247,
-    "nom": "Cordon Hoco Iphone",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 12
-  },
-  {
-    "id": 1248,
-    "nom": "Cordon Oraimo Iphone",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1249,
-    "nom": "Cordon Hoco Type C",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1251,
-    "nom": "Cordon Type C / Iphone Cordon Type C/ Iphone",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1254,
-    "nom": "Laptop Stand",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1256,
-    "nom": "Pointeur Logitech",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1259,
-    "nom": "Cle Usb Calus 64 Go",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1269,
-    "nom": "Ecouteurs Y22",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1273,
-    "nom": "Mutiplicateur De Port Usb 07 Port Multiplicateur De Port Usb 07 Port",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1274,
-    "nom": "Clavier Sans Fil Avec Souris",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1275,
-    "nom": "Dell Tapis Souris",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1276,
-    "nom": "Pochette",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1277,
-    "nom": "Chargeur Asus 3310",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1278,
-    "nom": "Chargeur Asus Bout Carre",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1279,
-    "nom": "Chargeur Hp Bout Escalier",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1280,
-    "nom": "Chargeur Hp Bout Jaune",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1281,
-    "nom": "Chargeur Ibm 16V",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1282,
-    "nom": "Chargeur Macbook L",
-    "categorie": "Accessoire",
-    "image": "/images/macbook-pro-13-mbp02.jpg",
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1283,
-    "nom": "Chargeur 12V D'Origine",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1284,
-    "nom": "Papier Paint",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1286,
-    "nom": "cle usb calus",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1289,
-    "nom": "d7 mini bafle",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1290,
-    "nom": "4 com ps",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1291,
-    "nom": "calus cle usb3",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1292,
-    "nom": "faster cle usb",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1293,
-    "nom": "hoco chargeur carre iphone",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1295,
-    "nom": "chargeur laptop universel",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1297,
-    "nom": "support tv led",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1298,
-    "nom": "cle usb calus",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1303,
-    "nom": "como star",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 8
-  },
-  {
-    "id": 1304,
-    "nom": "Casque Pg580",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1305,
-    "nom": "Casque Chat",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1306,
-    "nom": "ampoule rechargeable new emergency",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1307,
-    "nom": "lunette blutooth wriess",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1309,
-    "nom": "chargeur type c oraimo",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1310,
-    "nom": "cle usb 16 giga calus",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1140,
-    "nom": "Écouteurs Oraimo",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1141,
-    "nom": "Écouteurs iPhone",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1143,
-    "nom": "Écouteurs vrac",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1195,
-    "nom": "Ecouteur Samsung AKG",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1198,
-    "nom": "Casque P9",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1203,
-    "nom": "Airpods",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1212,
-    "nom": "Ecouteurs Samsung Type C",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1214,
-    "nom": "Airpod",
-    "categorie": "Audio",
-    "image": null,
-    "imageType": "headphone",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1174,
-    "nom": "Batterie iTel petit model",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1175,
-    "nom": "Batterie iTel 15FI",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1176,
-    "nom": "Batterie iTel 25BI BATTERIE ITEL 25 BI GRAND MODEL",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1178,
-    "nom": "Batterie Tecno Petit Model",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 8
-  },
-  {
-    "id": 1179,
-    "nom": "Batterie Samsung 12.6 WH",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1239,
-    "nom": "Piles Ag1",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1068,
-    "nom": "Chargeur Dell Petit Bout",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
+    "id": 1001,
+    "nom": "Laptop Fujitsu",
+    "categorie": "Laptop",
+    "image": "/images/produits/1001-laptop-fujitsu.webp",
+    "imageType": "laptop",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1070,
-    "nom": "Chargeur Dell Type-C",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1071,
-    "nom": "Chargeur Dell GB 6A et 9A",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1075,
-    "nom": "Chargeur Lenovo Type-C",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1077,
-    "nom": "Chargeur Lenovo BR",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1078,
-    "nom": "Chargeur Lenovo Petit Bout",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1079,
-    "nom": "Chargeur HP Bout bleu 3 et 4A",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1081,
-    "nom": "Chargeur HP GB 6 et 9A",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1083,
-    "nom": "Chargeur Acer Petit Bout",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1084,
-    "nom": "Chargeur Acer Normal",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1085,
-    "nom": "Chargeur Asus Petit Bout",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1086,
-    "nom": "Chargeur Toshiba",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1087,
-    "nom": "Chargeur Samsung",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1088,
-    "nom": "Chargeur Sony",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1089,
-    "nom": "Chargeur Surface Pro",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1090,
-    "nom": "Chargeur 12V Carton Chargeur 12V 2A",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1092,
-    "nom": "Chargeur 5V D'ORIGINE",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1216,
-    "nom": "CHARGEUR HP Gros Bout",
-    "categorie": "Chargeur PC",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1095,
-    "nom": "Chargeur Huawei 88W",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1096,
-    "nom": "Chargeur Huawei 88W (vrac)",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1098,
-    "nom": "Chargeur PB",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1100,
-    "nom": "Chargeur Oraimo Fast USB-Type-C",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1102,
-    "nom": "Chargeur Oraimo Fast USB-Android",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1186,
-    "nom": "Chargeur Hoco",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1242,
-    "nom": "Chargeur Android Oraimo",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1243,
-    "nom": "Chargeur Android Type C Oraimo",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 6
-  },
-  {
-    "id": 1244,
-    "nom": "Chargeur Android Type C/Iphone",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1245,
-    "nom": "Chargeur Type C/Iphone Chargeur Type C/ Iphone",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1246,
-    "nom": "Chargeur Samsung Type C",
-    "categorie": "Chargeur Tel",
-    "image": null,
-    "imageType": "charger",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1103,
-    "nom": "Câble HDMI 1,5m",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1105,
-    "nom": "Câble HDMI 5m",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1106,
-    "nom": "Câble VGA",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1107,
-    "nom": "Câble Display Port",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1108,
-    "nom": "Adaptateur Hdmi/Vga",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1109,
-    "nom": "Adaptateur Vga/Hdmi",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1110,
-    "nom": "Adaptateur Display/Vga",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1111,
-    "nom": "Adaptateur USB/HDMI",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1112,
-    "nom": "Adaptateur TYPE C/HDTV 3-en-1 Type-C/HDTV 3 EN 1",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1113,
-    "nom": "Adaptateur HDMI-USB",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1114,
-    "nom": "Adaptateur Simple simple",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 10
-  },
-  {
-    "id": 1115,
-    "nom": "Câble Desktop Original",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1116,
-    "nom": "Câble Laptop Original",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1117,
-    "nom": "Câble Laptop Copie",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 6
-  },
-  {
-    "id": 1122,
-    "nom": "Câble AV 2en1 Type 1",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1125,
-    "nom": "Câble AV 3en1 Cable AV 3en1",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1126,
-    "nom": "Câble ANI",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1127,
-    "nom": "Câble Radio",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 9
-  },
-  {
-    "id": 1129,
-    "nom": "Câble Réseau Sertit 5M",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1130,
-    "nom": "Adaptateur OTG Android",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1190,
-    "nom": "Cordon 3.0",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1192,
-    "nom": "Adaptateur video USB vers HDMI",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1193,
-    "nom": "IMPRIMANTE CABLE 1.5m",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1194,
-    "nom": "IMPRIMENTE cable 5m",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1197,
-    "nom": "Adaptateur OTG type-C",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1199,
-    "nom": "cable video 3 en 1",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1211,
-    "nom": "IMPRIMANTE CABLE 3m",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1224,
-    "nom": "Cable jack",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1229,
-    "nom": "Cable Hoco Android",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1230,
-    "nom": "Hoco Type C",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1231,
-    "nom": "Cable Hoco Iphone",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1232,
-    "nom": "Cable Hdtv Hdtv",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1262,
-    "nom": "Adaptateur Display/Hdmi",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1264,
-    "nom": "Cable Reseau Sertit 10M",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1265,
-    "nom": "Cable Reseau Sertit 1.5M",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1266,
-    "nom": "Cable Imprimante 3M",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1267,
-    "nom": "Cable Imprimante 1.5M",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1268,
-    "nom": "Cable Imprimante 5M",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1270,
-    "nom": "Cable Video 3 En 3",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1271,
-    "nom": "Cable 2.0 Hors Carton",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1147,
-    "nom": "Manette PS2",
-    "categorie": "Gaming",
-    "image": null,
-    "imageType": "gaming",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1148,
-    "nom": "Manette PS3",
-    "categorie": "Gaming",
-    "image": null,
-    "imageType": "gaming",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1149,
-    "nom": "Manette PS4",
-    "categorie": "Gaming",
-    "image": null,
-    "imageType": "gaming",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1043,
-    "nom": "Mini Clavier",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1044,
-    "nom": "Clavier Flexible",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1046,
-    "nom": "Souris Brocante Souris Occasion",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1047,
-    "nom": "Souris Vrac",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1048,
-    "nom": "Souris Neuve HP",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1051,
-    "nom": "Support Laptop",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 7
-  },
-  {
-    "id": 1052,
-    "nom": "Webcam",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1053,
-    "nom": "Connecteur RJ45",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1054,
-    "nom": "Boitier Disque Dur 2.0",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1055,
-    "nom": "Boitier Disque Dur 3.0",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1056,
-    "nom": "Clé WiFi wifi bleuetooth",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1057,
-    "nom": "Cle Wifi Antenne",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1058,
-    "nom": "Testeur Cable Reseau",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1060,
-    "nom": "Protection Clavier",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1061,
-    "nom": "Manchons",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 44
-  },
-  {
-    "id": 1062,
-    "nom": "Carte Graphique",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Occasion"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1063,
-    "nom": "Glasse téléphone GLASSE",
-    "categorie": "Informatique",
-    "image": null,
-    "imageType": "desktop",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 18
+    "refs": [
+      "DB-1"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1002,
     "nom": "Laptop HP",
     "categorie": "Laptop",
-    "image": null,
+    "image": "/images/produits/1002-laptop-hp.png",
     "imageType": "laptop",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-2"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1003,
     "nom": "Laptop Asus",
     "categorie": "Laptop",
-    "image": null,
+    "image": "/images/produits/1003-laptop-asus.jpg",
     "imageType": "laptop",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-3"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1004,
-    "nom": "Apple Macbook 2015",
-    "categorie": "Laptop",
-    "image": "/images/macbook-pro-13-mbp02.jpg",
-    "imageType": "laptop",
+    "nom": "Apple MacBook 2015",
+    "categorie": "MacBook",
+    "image": "/images/produits/1004-apple-macbook-2015.jpg",
+    "imageType": "mac",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-4"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1005,
     "nom": "Mini Desktop",
-    "categorie": "Laptop",
-    "image": null,
-    "imageType": "laptop",
+    "categorie": "Desktop",
+    "image": "/images/produits/1005-mini-desktop.jpg",
+    "imageType": "desktop",
     "prix": 0,
     "badge": null,
     "specs": {
-      "Processeur": "core i 5 10 generation",
+      "État": "Occasion",
+      "Processeur": "Core I 5 10 Generation",
       "RAM": "8 Go",
-      "Stockage": "128 Go",
-      "État": "Occasion"
+      "Stockage": "128 Go"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-5"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1006,
     "nom": "Vidéoprojecteur",
-    "categorie": "Laptop",
-    "image": null,
-    "imageType": "laptop",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1006-videoprojecteur.webp",
+    "imageType": "multimedia",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-6"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1007,
+    "nom": "Desktop",
+    "categorie": "Desktop",
+    "image": "/images/produits/1007-desktop.jpg",
+    "imageType": "desktop",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-7"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1008,
-    "nom": "Laptop Dell 14 pouces",
+    "nom": "Laptop Dell 14 Pouces",
     "categorie": "Laptop",
-    "image": null,
+    "image": "/images/produits/1008-laptop-dell-14-pouces.webp",
     "imageType": "laptop",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 4
+    "refs": [
+      "DB-8"
+    ],
+    "stock": 4,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1009,
-    "nom": "Apple Macbook 2017 - 13,3 pouces",
-    "categorie": "Laptop",
-    "image": "/images/macbook-pro-13-mbp02.jpg",
-    "imageType": "laptop",
+    "nom": "Apple MacBook 2017 - 13,3 Pouces",
+    "categorie": "MacBook",
+    "image": "/images/produits/1009-apple-macbook-2017-13-3-pouces.jpg",
+    "imageType": "mac",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 8
+    "refs": [
+      "DB-9"
+    ],
+    "stock": 8,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1010,
-    "nom": "Apple Macbook 2020 - 13,3 pouces",
-    "categorie": "Laptop",
-    "image": "/images/macbook-pro-13-mbp02.jpg",
-    "imageType": "laptop",
+    "nom": "Apple MacBook 2020 - 13,3 Pouces",
+    "categorie": "MacBook",
+    "image": "/images/produits/1010-apple-macbook-2020-13-3-pouces.jpg",
+    "imageType": "mac",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-10"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1011,
-    "nom": "Laptop Medion 15 pouces",
+    "nom": "Laptop Medion 15 Pouces",
     "categorie": "Laptop",
-    "image": null,
+    "image": "/images/produits/1011-laptop-medion-15-pouces.jpg",
     "imageType": "laptop",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-11"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1012,
-    "nom": "Laptop Dell 15 pouces",
+    "nom": "Laptop Dell 15 Pouces",
     "categorie": "Laptop",
-    "image": null,
+    "image": "/images/produits/1012-laptop-dell-15-pouces.webp",
     "imageType": "laptop",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-12"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1064,
-    "nom": "Moniteur 17 pouces",
-    "categorie": "Moniteur",
-    "image": null,
-    "imageType": "monitor",
+    "id": 1013,
+    "nom": "Disque Dur HDD 120 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1013-disque-dur-hdd-120-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-13"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1014,
+    "nom": "Disque Dur HDD 250 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1014-disque-dur-hdd-250-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-14"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1015,
+    "nom": "Disque Dur HDD 320 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1015-disque-dur-hdd-320-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-15"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1016,
+    "nom": "Disque Dur HDD 500 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1016-disque-dur-hdd-500-go.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-16"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1017,
+    "nom": "Disque Dur HDD 1 To",
+    "categorie": "Stockage",
+    "image": "/images/produits/1017-disque-dur-hdd-1-to.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-17"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1018,
+    "nom": "Disque Dur M2 128 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1018-disque-dur-m2-128-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-18"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1019,
+    "nom": "Disque Dur M2 256 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1019-disque-dur-m2-256-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-19"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1020,
+    "nom": "Disque Dur M2 512 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1020-disque-dur-m2-512-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-20"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1021,
+    "nom": "SSD 2.5\" 120 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1021-ssd-2-5-120-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-21"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1022,
+    "nom": "SSD 2.5\" 256 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1022-ssd-2-5-256-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-22"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1023,
+    "nom": "SSD 2.5\" 512 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1023-ssd-2-5-512-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-23"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1024,
+    "nom": "SSD 2.5\" 1 To",
+    "categorie": "Stockage",
+    "image": "/images/produits/1024-ssd-2-5-1-to.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-24"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1025,
+    "nom": "RAM Laptop PC4 4 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1025-ram-laptop-pc4-4-go.webp",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 4
+    "refs": [
+      "DB-25"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1066,
-    "nom": "Moniteur 24 pouces",
-    "categorie": "Moniteur",
-    "image": null,
-    "imageType": "monitor",
+    "id": 1026,
+    "nom": "RAM Laptop PC4 8 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1026-ram-laptop-pc4-8-go.jpg",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-26"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1067,
-    "nom": "Moniteur 24 pouces sans bordures",
-    "categorie": "Moniteur",
-    "image": null,
-    "imageType": "monitor",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1151,
-    "nom": "Telecommande Canal+",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1152,
-    "nom": "Telecommande Lg",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1153,
-    "nom": "Telecommande Digisat",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1154,
-    "nom": "Télécommande Universelle",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1156,
-    "nom": "Telecommande Hisense",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1157,
-    "nom": "Telecommande Nd",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1158,
-    "nom": "Combo TV",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
+    "id": 1027,
+    "nom": "RAM Laptop PC4 16 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1027-ram-laptop-pc4-16-go.webp",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Occasion"
     },
-    "refs": [],
-    "stock": 3
+    "refs": [
+      "DB-27"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1160,
-    "nom": "Port Carte Mémoire USB Grand Modèle",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
+    "id": 1028,
+    "nom": "RAM Laptop PC3 4 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1028-ram-laptop-pc3-4-go.jpg",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 3
+    "refs": [
+      "DB-28"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1215,
-    "nom": "Cle Bluetooth Wifi",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
+    "id": 1029,
+    "nom": "RAM Laptop PC3 8 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1029-ram-laptop-pc3-8-go.webp",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-29"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1255,
-    "nom": "Webcam",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
+    "id": 1030,
+    "nom": "RAM Laptop PC3 16 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1030-ram-laptop-pc3-16-go.jpg",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-30"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1263,
-    "nom": "Baffle D7",
-    "categorie": "Multimédia",
-    "image": null,
-    "imageType": "multimedia",
+    "id": 1031,
+    "nom": "RAM Desktop PC3 4 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1031-ram-desktop-pc3-4-go.webp",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-31"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1183,
-    "nom": "Multimètre",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
+    "id": 1032,
+    "nom": "RAM Desktop PC3 8 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1032-ram-desktop-pc3-8-go.webp",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 8
+    "refs": [
+      "DB-32"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1189,
-    "nom": "Fer a soudé",
-    "categorie": "Accessoire",
-    "image": null,
-    "imageType": "accessory",
+    "id": 1033,
+    "nom": "RAM Desktop PC3 16 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1033-ram-desktop-pc3-16-go.webp",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-33"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1161,
-    "nom": "Pile CMOS 2032",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
+    "id": 1034,
+    "nom": "RAM Desktop PC4 4 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1034-ram-desktop-pc4-4-go.jpg",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 5
+    "refs": [
+      "DB-34"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1162,
-    "nom": "Pile CMOS 2025",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
+    "id": 1035,
+    "nom": "RAM Desktop PC4 8 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1035-ram-desktop-pc4-8-go.jpg",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-35"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
-    "id": 1163,
-    "nom": "Pile 9V",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
+    "id": 1036,
+    "nom": "RAM Desktop PC4 16 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1036-ram-desktop-pc4-16-go.jpg",
+    "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
-      "État": "Neuf"
+      "État": "Occasion"
     },
-    "refs": [],
-    "stock": 9
-  },
-  {
-    "id": 1164,
-    "nom": "Pile Bouton LR44",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1165,
-    "nom": "Pile Bouton LR1130",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 7
-  },
-  {
-    "id": 1166,
-    "nom": "Pile Bouton LR626",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 3
-  },
-  {
-    "id": 1167,
-    "nom": "Pile Bouton LR41W",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 8
-  },
-  {
-    "id": 1168,
-    "nom": "Pile Bouton LR62W",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 5
-  },
-  {
-    "id": 1169,
-    "nom": "Pile Kodak/Toceba Toceba",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 35
-  },
-  {
-    "id": 1170,
-    "nom": "Pile Duracell Grand Modèle",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1171,
-    "nom": "Pile Duracell Petit Modèle",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
-  },
-  {
-    "id": 1172,
-    "nom": "Pile 10 éléments Vrac Petit Modèle",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 52
-  },
-  {
-    "id": 1173,
-    "nom": "Pile 10 éléments Vrac Grand Modèle",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 7
-  },
-  {
-    "id": 1238,
-    "nom": "Piles  Ag3 Piles Ag3",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 8
-  },
-  {
-    "id": 1241,
-    "nom": "Piles Tocebal",
-    "categorie": "Batterie",
-    "image": null,
-    "imageType": "battery",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 21
-  },
-  {
-    "id": 1180,
-    "nom": "Rallonge PowerMax",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 1
-  },
-  {
-    "id": 1181,
-    "nom": "Rallonge Simple 3 prises",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 2
-  },
-  {
-    "id": 1182,
-    "nom": "Rallonge Simple 4 prises",
-    "categorie": "Câble/Vidéo",
-    "image": null,
-    "imageType": "cable",
-    "prix": 0,
-    "badge": null,
-    "specs": {
-      "État": "Neuf"
-    },
-    "refs": [],
-    "stock": 4
+    "refs": [
+      "DB-36"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
   },
   {
     "id": 1037,
-    "nom": "Clé USB FASTER 2 GO CLE USB FASTER 2 GO",
+    "nom": "Clé USB Faster 2 Go",
     "categorie": "Stockage",
-    "image": null,
+    "image": "/images/produits/1037-cle-usb-faster-2-go.jpg",
     "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 3
+    "refs": [
+      "DB-37"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1038,
-    "nom": "Clé USB FASTER 4 GO CLE USB FASTER 4 GO",
+    "nom": "Clé USB Faster 4 Go",
     "categorie": "Stockage",
-    "image": null,
+    "image": "/images/produits/1038-cle-usb-faster-4-go.jpg",
     "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-38",
+      "DB-260"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1039,
+    "nom": "Clé USB Faster 8 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1039-cle-usb-faster-8-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-39"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1040,
+    "nom": "Clé USB 16 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1040-cle-usb-16-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-40"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1041,
     "nom": "Clé USB 32 Go",
     "categorie": "Stockage",
-    "image": null,
+    "image": "/images/produits/1041-cle-usb-32-go.webp",
     "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-41"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1042,
     "nom": "Clé USB 64 Go",
     "categorie": "Stockage",
-    "image": null,
+    "image": "/images/produits/1042-cle-usb-64-go.webp",
     "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-42"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
-    "id": 1191,
-    "nom": "Cordon 2.0",
-    "categorie": "Stockage",
-    "image": null,
-    "imageType": "storage",
+    "id": 1043,
+    "nom": "Mini Clavier",
+    "categorie": "Informatique",
+    "image": "/images/produits/1043-mini-clavier.jpg",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-43"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
-    "id": 1228,
-    "nom": "Cle Usb Sandisk 8Go",
-    "categorie": "Stockage",
-    "image": null,
-    "imageType": "storage",
+    "id": 1044,
+    "nom": "Clavier Flexible",
+    "categorie": "Informatique",
+    "image": "/images/produits/1044-clavier-flexible.webp",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-44"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
-    "id": 1261,
-    "nom": "Cle Usb Calus 16 Go",
-    "categorie": "Stockage",
-    "image": null,
+    "id": 1045,
+    "nom": "Souris Bluetooth",
+    "categorie": "Informatique",
+    "image": "/images/produits/1045-souris-bluetooth.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-45"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1046,
+    "nom": "Souris Brocante Souris Occasion",
+    "categorie": "Informatique",
+    "image": "/images/produits/1046-souris-brocante-souris-occasion.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-46"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1047,
+    "nom": "Souris Vrac Neuve",
+    "categorie": "Informatique",
+    "image": "/images/produits/1047-souris-vrac-neuve.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-47"
+    ],
+    "stock": 5,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1048,
+    "nom": "Souris Neuve HP",
+    "categorie": "Informatique",
+    "image": "/images/produits/1048-souris-neuve-hp.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-48"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1049,
+    "nom": "Souris Neuve Lenovo",
+    "categorie": "Informatique",
+    "image": "/images/produits/1049-souris-neuve-lenovo.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-49"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1050,
+    "nom": "Souris Gaming",
+    "categorie": "Informatique",
+    "image": "/images/produits/1050-souris-gaming.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-50",
+      "DB-150"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1051,
+    "nom": "Support Laptop",
+    "categorie": "Informatique",
+    "image": "/images/produits/1051-support-laptop.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-51"
+    ],
+    "stock": 7,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1052,
+    "nom": "Webcam",
+    "categorie": "Informatique",
+    "image": "/images/produits/1052-webcam.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-52",
+      "DB-255"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1053,
+    "nom": "Connecteur RJ45",
+    "categorie": "Informatique",
+    "image": "/images/produits/1053-connecteur-rj45.png",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-53"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1054,
+    "nom": "Boitier Disque Dur 2.0",
+    "categorie": "Informatique",
+    "image": "/images/produits/1054-boitier-disque-dur-2-0.webp",
     "imageType": "storage",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-54"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1055,
+    "nom": "Boitier Disque Dur 3.0",
+    "categorie": "Informatique",
+    "image": "/images/produits/1055-boitier-disque-dur-3-0.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-55"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1056,
+    "nom": "Clé WiFi Bluetooth",
+    "categorie": "Informatique",
+    "image": "/images/produits/1056-cle-wifi-bluetooth.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-56",
+      "DB-223"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1057,
+    "nom": "Clé WiFi Antenne",
+    "categorie": "Informatique",
+    "image": "/images/produits/1057-cle-wifi-antenne.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-57"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1058,
+    "nom": "Testeur Câble Réseau",
+    "categorie": "Informatique",
+    "image": "/images/produits/1058-testeur-cable-reseau.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-58"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1059,
+    "nom": "Adaptateur USB/RJ45",
+    "categorie": "Informatique",
+    "image": "/images/produits/1059-adaptateur-usb-rj45.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-59"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1060,
+    "nom": "Protection Clavier",
+    "categorie": "Informatique",
+    "image": "/images/produits/1060-protection-clavier.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-60"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1061,
+    "nom": "Manchons",
+    "categorie": "Informatique",
+    "image": "/images/produits/generique-accessory.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-61"
+    ],
+    "stock": 44,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1062,
+    "nom": "Carte Graphique",
+    "categorie": "Informatique",
+    "image": "/images/produits/1062-carte-graphique.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-62"
+    ],
+    "stock": 4,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1063,
+    "nom": "Glasse Téléphone",
+    "categorie": "Informatique",
+    "image": "/images/produits/1063-glasse-telephone.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-63"
+    ],
+    "stock": 18,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1064,
+    "nom": "Moniteur 17 Pouces",
+    "categorie": "Moniteur",
+    "image": "/images/produits/1064-moniteur-17-pouces.webp",
+    "imageType": "monitor",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-64"
+    ],
+    "stock": 4,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1065,
+    "nom": "Moniteur 19 Pouces",
+    "categorie": "Moniteur",
+    "image": "/images/produits/1065-moniteur-19-pouces.webp",
+    "imageType": "monitor",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-65"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1066,
+    "nom": "Moniteur 24 Pouces",
+    "categorie": "Moniteur",
+    "image": "/images/produits/1066-moniteur-24-pouces.webp",
+    "imageType": "monitor",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-66"
+    ],
+    "stock": 2,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1067,
+    "nom": "Moniteur 24 Pouces Sans Bordures",
+    "categorie": "Moniteur",
+    "image": "/images/produits/1067-moniteur-24-pouces-sans-bordures.jpg",
+    "imageType": "monitor",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-67"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1068,
+    "nom": "Chargeur Dell Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1068-chargeur-dell-petit-bout.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-68"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1069,
+    "nom": "Chargeur Dell Gros Bout",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1069-chargeur-dell-gros-bout.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-69"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1070,
+    "nom": "Chargeur Dell Type-C",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1070-chargeur-dell-type-c.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-70"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1071,
+    "nom": "Chargeur Dell GB 6A Et 9A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1071-chargeur-dell-gb-6a-et-9a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-71"
+    ],
+    "stock": 5,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1072,
+    "nom": "Chargeur Dell GB 3A Et 4A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1072-chargeur-dell-gb-3a-et-4a.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-72"
+    ],
+    "stock": 3,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1073,
+    "nom": "Chargeur Dell USB",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1073-chargeur-dell-usb.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-73"
+    ],
+    "stock": 10,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1074,
+    "nom": "Chargeur Lenovo Bout Carré",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1074-chargeur-lenovo-bout-carre.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-74"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1075,
+    "nom": "Chargeur Lenovo Type-C",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1075-chargeur-lenovo-type-c.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-75"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1076,
+    "nom": "Chargeur Lenovo Bc",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1076-chargeur-lenovo-bc.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-76"
+    ],
+    "stock": 4,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1077,
+    "nom": "Chargeur Lenovo Br",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1077-chargeur-lenovo-br.png",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-77"
+    ],
+    "stock": 2,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1078,
+    "nom": "Chargeur Lenovo Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1078-chargeur-lenovo-petit-bout.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-78"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1079,
+    "nom": "Chargeur HP Bout Bleu 3 Et 4A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1079-chargeur-hp-bout-bleu-3-et-4a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-79"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1080,
+    "nom": "Chargeur HP Bout Bleu 6 Et 3A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1080-chargeur-hp-bout-bleu-6-et-3a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-80"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1081,
+    "nom": "Chargeur HP GB 6 Et 9A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1081-chargeur-hp-gb-6-et-9a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-81"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1082,
+    "nom": "Chargeur HP Bb 6 Et 9A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1082-chargeur-hp-bb-6-et-9a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-82"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1083,
+    "nom": "Chargeur Acer Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1083-chargeur-acer-petit-bout.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-83"
+    ],
+    "stock": 3,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1084,
+    "nom": "Chargeur Acer Normal",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1084-chargeur-acer-normal.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-84"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1085,
+    "nom": "Chargeur Asus Petit Bout",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1085-chargeur-asus-petit-bout.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-85"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1086,
+    "nom": "Chargeur Toshiba",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1086-chargeur-toshiba.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-86"
+    ],
+    "stock": 5,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1087,
+    "nom": "Chargeur Samsung",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1087-chargeur-samsung.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-87"
+    ],
+    "stock": 2,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1088,
+    "nom": "Chargeur Sony",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1088-chargeur-sony.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-88"
+    ],
+    "stock": 2,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1089,
+    "nom": "Chargeur Surface Pro",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1089-chargeur-surface-pro.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-89"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1090,
+    "nom": "Chargeur 12V Carton Chargeur 12V 2A",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1090-chargeur-12v-carton-chargeur-12v-2a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-90"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1091,
+    "nom": "Chargeur 9V 2A T",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1091-chargeur-9v-2a-t.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-91"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1092,
+    "nom": "Chargeur 5V D'origine",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1092-chargeur-5v-d-origine.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-92"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1093,
+    "nom": "Chargeur Xiaomi 120W",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1093-chargeur-xiaomi-120w.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-93"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1094,
+    "nom": "Chargeur Xiaomi 160W",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1094-chargeur-xiaomi-160w.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-94"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1095,
+    "nom": "Chargeur Huawei 88W",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1095-chargeur-huawei-88w.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-95"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1096,
+    "nom": "Chargeur Huawei 88W (Vrac)",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1096-chargeur-huawei-88w-vrac.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-96"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1097,
+    "nom": "Chargeur 5G 88W",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1097-chargeur-5g-88w.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-97"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1098,
+    "nom": "Chargeur Pb",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1098-chargeur-pb.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-98"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1099,
+    "nom": "Chargeur Canal+",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1099-chargeur-canal.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-99"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1100,
+    "nom": "Chargeur Oraimo Fast USB-Type-C",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1100-chargeur-oraimo-fast-usb-type-c.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-100"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1101,
+    "nom": "Chargeur Oraimo Fast USB-iPhone",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1101-chargeur-oraimo-fast-usb-iphone.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-101"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1102,
+    "nom": "Chargeur Oraimo Fast USB-Android",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1102-chargeur-oraimo-fast-usb-android.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-102"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1103,
+    "nom": "Câble HDMI 1,5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1103-cable-hdmi-1-5m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-103"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1104,
+    "nom": "Câble HDMI 3m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1104-cable-hdmi-3m.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-104"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1105,
+    "nom": "Câble HDMI 5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1105-cable-hdmi-5m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-105"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1106,
+    "nom": "Câble VGA",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1106-cable-vga.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-106"
+    ],
+    "stock": 6,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1107,
+    "nom": "Câble Display Port",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1107-cable-display-port.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-107"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1108,
+    "nom": "Adaptateur HDMI/VGA",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1108-adaptateur-hdmi-vga.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-108"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1109,
+    "nom": "Adaptateur VGA/HDMI",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1109-adaptateur-vga-hdmi.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-109"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1110,
+    "nom": "Adaptateur Display/VGA",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1110-adaptateur-display-vga.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-110"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1111,
+    "nom": "Adaptateur USB/HDMI",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1111-adaptateur-usb-hdmi.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-111"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1112,
+    "nom": "Adaptateur Type-C/HDTV 3-En-1",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1112-adaptateur-type-c-hdtv-3-en-1.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-112"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1113,
+    "nom": "Adaptateur HDMI-USB",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1113-adaptateur-hdmi-usb.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-113"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1114,
+    "nom": "Adaptateur Simple",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1114-adaptateur-simple.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-114"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1115,
+    "nom": "Câble Desktop Original",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1115-cable-desktop-original.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-115"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1116,
+    "nom": "Câble Laptop Original",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1116-cable-laptop-original.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-116"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1117,
+    "nom": "Câble Laptop Copie",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1117-cable-laptop-copie.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-117"
+    ],
+    "stock": 16,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1118,
+    "nom": "Câble Rallonge 1,5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1118-cable-rallonge-1-5m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-118"
+    ],
+    "stock": 10,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1119,
+    "nom": "Câble Rallonge 3m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1119-cable-rallonge-3m.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-119"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1120,
+    "nom": "Câble Rallonge 5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1120-cable-rallonge-5m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-120"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1121,
+    "nom": "Rallonge USB",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1121-rallonge-usb.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-121"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1122,
+    "nom": "Câble Av 2en1 Type 1",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1122-cable-av-2en1-type-1.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-122"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1123,
+    "nom": "Câble Av 2en1 Type 2",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1123-cable-av-2en1-type-2.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-123"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1124,
+    "nom": "Câble Av 2en1 Type 3",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1124-cable-av-2en1-type-3.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-124"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1125,
+    "nom": "Câble Av 3en1",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1125-cable-av-3en1.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-125"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1126,
+    "nom": "Câble Ani",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1126-cable-ani.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-126"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1127,
+    "nom": "Câble Radio",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1127-cable-radio.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-127"
+    ],
+    "stock": 9,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1128,
+    "nom": "Câble Jaune-Noir Multifonction",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1128-cable-jaune-noir-multifonction.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-128"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1129,
+    "nom": "Câble Réseau Sertit 5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1129-cable-reseau-sertit-5m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-129"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1130,
+    "nom": "Adaptateur OTG Android",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1130-adaptateur-otg-android.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-130"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1131,
-    "nom": "Power Bank ORAIMO 10 000 mAh",
+    "nom": "Power Bank Oraimo 10 000 mAh",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1131-power-bank-oraimo-10-000-mah.webp",
+    "imageType": "battery",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-131"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1132,
+    "nom": "Power Bank 20 000 mAh",
+    "categorie": "Téléphonie",
+    "image": "/images/produits/1132-power-bank-20-000-mah.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-132"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1133,
     "nom": "Cordon USB 2A Type-C",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1133-cordon-usb-2a-type-c.webp",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 5
+    "refs": [
+      "DB-133"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1134,
     "nom": "Cordon USB 2A Android",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1134-cordon-usb-2a-android.webp",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 3
+    "refs": [
+      "DB-134"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1135,
     "nom": "Cordon USB 2A iPhone",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1135-cordon-usb-2a-iphone.jpg",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 4
+    "refs": [
+      "DB-135"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1136,
-    "nom": "Cordon Fast Charge Type-C vers Type-C",
+    "nom": "Cordon Fast Charge Type-C Vers Type-C",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1136-cordon-fast-charge-type-c-vers-type-c.jpg",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 4
+    "refs": [
+      "DB-136"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1137,
-    "nom": "Cordon Fast Charge USB-IPhone",
+    "nom": "Cordon Fast Charge USB-iPhone",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1137-cordon-fast-charge-usb-iphone.jpg",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 7
+    "refs": [
+      "DB-137"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1138,
-    "nom": "Data Cable Set",
+    "nom": "Data Câble Set",
     "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "image": "/images/produits/1138-data-cable-set.webp",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-138"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1139,
+    "nom": "AirPods",
+    "categorie": "Audio",
+    "image": "/images/produits/1139-airpods.png",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-139"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1140,
+    "nom": "Écouteurs Oraimo",
+    "categorie": "Audio",
+    "image": "/images/produits/1140-ecouteurs-oraimo.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-140"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1141,
+    "nom": "Écouteurs iPhone",
+    "categorie": "Audio",
+    "image": "/images/produits/1141-ecouteurs-iphone.webp",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-141"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1142,
+    "nom": "Écouteurs Type-C Écouteurs Type-C",
+    "categorie": "Audio",
+    "image": "/images/produits/1142-ecouteurs-type-c-ecouteurs-type-c.webp",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-142"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1143,
+    "nom": "Écouteurs Vrac",
+    "categorie": "Audio",
+    "image": "/images/produits/1143-ecouteurs-vrac.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-143"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1144,
+    "nom": "Casque JBL",
+    "categorie": "Audio",
+    "image": "/images/produits/1144-casque-jbl.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-144"
+    ],
+    "stock": 0,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1145,
+    "nom": "Micro Cravate Avec Fil",
+    "categorie": "Audio",
+    "image": "/images/produits/1145-micro-cravate-avec-fil.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-145"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1146,
+    "nom": "Manette PC",
+    "categorie": "Gaming",
+    "image": "/images/produits/1146-manette-pc.jpg",
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-146"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1147,
+    "nom": "Manette PS2",
+    "categorie": "Gaming",
+    "image": "/images/produits/1147-manette-ps2.jpg",
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-147"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1148,
+    "nom": "Manette PS3",
+    "categorie": "Gaming",
+    "image": "/images/produits/1148-manette-ps3.jpg",
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-148"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1149,
+    "nom": "Manette PS4",
+    "categorie": "Gaming",
+    "image": "/images/produits/1149-manette-ps4.jpg",
+    "imageType": "gaming",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-149"
+    ],
+    "stock": 1,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1150,
+    "nom": "Télécommande Canal+",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1150-telecommande-canal.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-151"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1151,
+    "nom": "Télécommande Lg",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1151-telecommande-lg.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-152"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1152,
+    "nom": "Télécommande Digisat",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1152-telecommande-digisat.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-153"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1153,
+    "nom": "Télécommande Universelle",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1153-telecommande-universelle.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-154"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1154,
+    "nom": "Télécommande Grundig",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1154-telecommande-grundig.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-155"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1155,
+    "nom": "Télécommande Hisense",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1155-telecommande-hisense.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-156"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1156,
+    "nom": "Télécommande Nd",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1156-telecommande-nd.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-157"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1157,
+    "nom": "Combo TV",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1157-combo-tv.webp",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Occasion"
+    },
+    "refs": [
+      "DB-158"
+    ],
+    "stock": 3,
+    "etat": "Occasion",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1158,
+    "nom": "Port Carte Mémoire USB Petit Modèle",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1158-port-carte-memoire-usb-petit-modele.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-159"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1159,
+    "nom": "Port Carte Mémoire USB Grand Modèle",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1159-port-carte-memoire-usb-grand-modele.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-160"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1160,
+    "nom": "Pile CMOS 2032",
+    "categorie": "Batterie",
+    "image": "/images/produits/1160-pile-cmos-2032.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-161"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1161,
+    "nom": "Pile CMOS 2025",
+    "categorie": "Batterie",
+    "image": "/images/produits/1161-pile-cmos-2025.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-162"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1162,
+    "nom": "Pile 9V",
+    "categorie": "Batterie",
+    "image": "/images/produits/1162-pile-9v.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-163"
+    ],
+    "stock": 9,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1163,
+    "nom": "Pile Bouton LR44",
+    "categorie": "Batterie",
+    "image": "/images/produits/1163-pile-bouton-lr44.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-164"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1164,
+    "nom": "Pile Bouton LR1130",
+    "categorie": "Batterie",
+    "image": "/images/produits/1164-pile-bouton-lr1130.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-165"
+    ],
+    "stock": 7,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1165,
+    "nom": "Pile Bouton LR626",
+    "categorie": "Batterie",
+    "image": "/images/produits/1165-pile-bouton-lr626.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-166"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1166,
+    "nom": "Pile Bouton LR41W",
+    "categorie": "Batterie",
+    "image": "/images/produits/1166-pile-bouton-lr41w.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-167"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1167,
+    "nom": "Pile Bouton LR62W",
+    "categorie": "Batterie",
+    "image": "/images/produits/1167-pile-bouton-lr62w.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-168"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1168,
+    "nom": "Pile Kodak/Tocebal",
+    "categorie": "Batterie",
+    "image": "/images/produits/1168-pile-kodak-tocebal.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-169"
+    ],
+    "stock": 35,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1169,
+    "nom": "Pile Duracell Grand Modèle",
+    "categorie": "Batterie",
+    "image": "/images/produits/1169-pile-duracell-grand-modele.png",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-170"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1170,
+    "nom": "Pile Duracell Petit Modèle",
+    "categorie": "Batterie",
+    "image": "/images/produits/1170-pile-duracell-petit-modele.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-171"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1171,
+    "nom": "Pile 10 Éléments Vrac Petit Modèle",
+    "categorie": "Batterie",
+    "image": "/images/produits/1171-pile-10-elements-vrac-petit-modele.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-172"
+    ],
+    "stock": 52,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1172,
+    "nom": "Pile 10 Éléments Vrac Grand Modèle",
+    "categorie": "Batterie",
+    "image": "/images/produits/1172-pile-10-elements-vrac-grand-modele.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-173"
+    ],
+    "stock": 7,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1173,
+    "nom": "Batterie iTel Petit Model",
+    "categorie": "Batterie",
+    "image": "/images/produits/1173-batterie-itel-petit-model.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-174"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1174,
+    "nom": "Batterie iTel 15fi",
+    "categorie": "Batterie",
+    "image": "/images/produits/1174-batterie-itel-15fi.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-175"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1175,
+    "nom": "Batterie iTel 25 Bi Grand Model",
+    "categorie": "Batterie",
+    "image": "/images/produits/1175-batterie-itel-25-bi-grand-model.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-176"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1176,
+    "nom": "Batterie Li-Ion 3.8V 12.16 Wh",
+    "categorie": "Batterie",
+    "image": "/images/produits/1176-batterie-li-ion-3-8v-12-16-wh.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-177"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1177,
+    "nom": "Batterie Tecno Petit Model",
+    "categorie": "Batterie",
+    "image": "/images/produits/1177-batterie-tecno-petit-model.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-178"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1178,
+    "nom": "Batterie Samsung 12.6 Wh",
+    "categorie": "Batterie",
+    "image": "/images/produits/1178-batterie-samsung-12-6-wh.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-179"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1179,
+    "nom": "Rallonge Powermax",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1179-rallonge-powermax.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-180"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1180,
+    "nom": "Rallonge Simple 3 Prises",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1180-rallonge-simple-3-prises.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-181"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1181,
+    "nom": "Rallonge Simple 4 Prises",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1181-rallonge-simple-4-prises.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-182"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1182,
+    "nom": "Multimètre",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1182-multimetre.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-183"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1183,
+    "nom": "Souris Sans Fil Neuve",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1183-souris-sans-fil-neuve.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-184"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1184,
+    "nom": "Cordon Fast Charge 2en1 Type-C Vers Type-C/iPhone",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1184-cordon-fast-charge-2en1-type-c-vers-type-c-iphon.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-185"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1185,
+    "nom": "Chargeur Hoco iPhone",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1185-chargeur-hoco-iphone.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-186"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1186,
+    "nom": "Cordon Fast Charge Type-C Vers iPhone",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1186-cordon-fast-charge-type-c-vers-iphone.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-187"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1187,
+    "nom": "Stikers Azerty Claviers Stickers",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1187-stikers-azerty-claviers-stickers.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-188"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1188,
+    "nom": "Fer A Soudé",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1188-fer-a-soude.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-189"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1189,
+    "nom": "Cordon 3.0",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1189-cordon-3-0.png",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-190"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1190,
+    "nom": "Cordon 2.0",
+    "categorie": "Stockage",
+    "image": "/images/produits/1190-cordon-2-0.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-191"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1191,
+    "nom": "Adaptateur Vidéo USB Vers HDMI",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1191-adaptateur-video-usb-vers-hdmi.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-192"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1192,
+    "nom": "Imprimante Câble 1.5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1192-imprimante-cable-1-5m.png",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-193"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1193,
+    "nom": "Imprimente Câble 5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1193-imprimente-cable-5m.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-194"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1194,
+    "nom": "Ecouteur Samsung AKG",
+    "categorie": "Audio",
+    "image": "/images/produits/1194-ecouteur-samsung-akg.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-195"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1195,
+    "nom": "Multiplicateur De Port USB 4 Port",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1195-multiplicateur-de-port-usb-4-port.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-196"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1196,
+    "nom": "Adaptateur OTG Type-C",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1196-adaptateur-otg-type-c.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-197"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1197,
+    "nom": "Casque P9",
+    "categorie": "Audio",
+    "image": "/images/produits/1197-casque-p9.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-198"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1198,
+    "nom": "Câble Vidéo 3 En 1",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1198-cable-video-3-en-1.png",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-199"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1199,
+    "nom": "Câble Vidéo 2 En 1",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1199-cable-video-2-en-1.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-200"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1200,
+    "nom": "Câble DVI",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1200-cable-dvi.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-201"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1201,
+    "nom": "Boitier M2/NVMe",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1201-boitier-m2-nvme.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-202"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1202,
+    "nom": "AirPods Carrele",
+    "categorie": "Audio",
+    "image": "/images/produits/1202-airpods-carrele.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-203"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1203,
+    "nom": "AirPods Pro Usa",
+    "categorie": "Audio",
+    "image": "/images/produits/1203-airpods-pro-usa.webp",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-204"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1204,
+    "nom": "Clé USB Calus 16 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1204-cle-usb-calus-16-go.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-205",
+      "DB-261"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1205,
+    "nom": "Connecteur Disque Dur",
+    "categorie": "Stockage",
+    "image": "/images/produits/1205-connecteur-disque-dur.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-206"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1206,
+    "nom": "Adaptateur Marken",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1206-adaptateur-marken.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-207"
+    ],
+    "stock": 20,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1207,
+    "nom": "Adaptateur Multiple",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1207-adaptateur-multiple.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-208"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1208,
+    "nom": "Clavier Desktop Neuf",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1208-clavier-desktop-neuf.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-209"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1209,
+    "nom": "Clavier Desktop Occasion",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1209-clavier-desktop-occasion.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-210"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1210,
+    "nom": "Imprimante Câble 3m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1210-imprimante-cable-3m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-211"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1211,
+    "nom": "Ecouteurs Samsung Type-C",
+    "categorie": "Audio",
+    "image": "/images/produits/1211-ecouteurs-samsung-type-c.webp",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-212"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1212,
+    "nom": "Power Bank Denis",
+    "categorie": "Téléphonie",
+    "image": "/images/produits/1212-power-bank-denis.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-213"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1213,
-    "nom": "Power Bank Denis",
-    "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "nom": "AirPod M10",
+    "categorie": "Audio",
+    "image": "/images/produits/1213-airpod-m10.webp",
+    "imageType": "headphone",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-214"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1214,
+    "nom": "Clé Bluetooth WiFi",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1214-cle-bluetooth-wifi.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-215"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1215,
+    "nom": "Chargeur HP Gros Bout",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1215-chargeur-hp-gros-bout.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-216"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1216,
+    "nom": "Cordon USB Data Android",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1216-cordon-usb-data-android.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-217"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1217,
+    "nom": "Clavier Sans Fil Qwertz",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1217-clavier-sans-fil-qwertz.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-218"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1218,
+    "nom": "Cordon USB-Samsung",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1218-cordon-usb-samsung.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-219"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1219,
+    "nom": "Cordon Fast Charge USB-Android Et Type-C",
+    "categorie": "Téléphonie",
+    "image": "/images/produits/1219-cordon-fast-charge-usb-android-et-type-c.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-220"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1220,
-    "nom": "Cordon Fast Charge USB-Android et Type C",
-    "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "nom": "Cordon USB Data Type-C-Type-C",
+    "categorie": "Accessoire",
+    "image": "/images/produits/generique-cable.jpg",
+    "imageType": "cable",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 2
+    "refs": [
+      "DB-221"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1221,
+    "nom": "Chargeur iPhone Complet",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1221-chargeur-iphone-complet.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-222"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1222,
+    "nom": "Câble Jack",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1222-cable-jack.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-224"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1223,
+    "nom": "Housse Laptop",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1223-housse-laptop.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-225"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1224,
+    "nom": "Pochettes Tablettes",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1224-pochettes-tablettes.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-226"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1225,
+    "nom": "Batterie Dell Latude 33.20",
+    "categorie": "Batterie",
+    "image": "/images/produits/1225-batterie-dell-latude-33-20.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-227"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1226,
+    "nom": "Clé USB SanDisk 8 Go",
+    "categorie": "Stockage",
+    "image": "/images/produits/1226-cle-usb-sandisk-8-go.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-228"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1227,
+    "nom": "Câble Hoco Android",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1227-cable-hoco-android.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-229"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1228,
+    "nom": "Hoco Type-C",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1228-hoco-type-c.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-230"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1229,
+    "nom": "Câble Hoco iPhone",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1229-cable-hoco-iphone.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-231"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1230,
+    "nom": "Câble HDTV",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1230-cable-hdtv.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-232"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1231,
+    "nom": "HP Type-C",
+    "categorie": "Chargeur PC",
+    "image": "/images/produits/1231-hp-type-c.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-233"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1232,
+    "nom": "Souris Sans Fil Occasion",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1232-souris-sans-fil-occasion.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-234"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1233,
+    "nom": "Chargeur 5V 3A",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1233-chargeur-5v-3a.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-235"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1234,
+    "nom": "TV Box",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1234-tv-box.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-236"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1235,
+    "nom": "Modem Occasion",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1235-modem-occasion.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-237"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1236,
+    "nom": "Piles Ag3",
+    "categorie": "Batterie",
+    "image": "/images/produits/1236-piles-ag3.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-238"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1237,
+    "nom": "Piles Ag1 364",
+    "categorie": "Batterie",
+    "image": "/images/produits/1237-piles-ag1-364.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-239"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1238,
+    "nom": "Piles Tocebal Petit Modele",
+    "categorie": "Batterie",
+    "image": "/images/produits/1238-piles-tocebal-petit-modele.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-240",
+      "DB-241"
+    ],
+    "stock": 21,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1239,
+    "nom": "Chargeur Android Oraimo",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1239-chargeur-android-oraimo.png",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-242"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1240,
+    "nom": "Chargeur Android Type-C Oraimo",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1240-chargeur-android-type-c-oraimo.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-243"
+    ],
+    "stock": 6,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1241,
+    "nom": "Chargeur Android Type-C/iPhone",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1241-chargeur-android-type-c-iphone.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-244"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1242,
+    "nom": "Chargeur Type-C/iPhone",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1242-chargeur-type-c-iphone.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-245"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1243,
+    "nom": "Chargeur Samsung Type-C",
+    "categorie": "Chargeur Tel",
+    "image": "/images/produits/1243-chargeur-samsung-type-c.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-246"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1244,
+    "nom": "Cordon Hoco iPhone",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1244-cordon-hoco-iphone.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-247"
+    ],
+    "stock": 12,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1245,
+    "nom": "Cordon Oraimo iPhone",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1245-cordon-oraimo-iphone.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-248"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1246,
+    "nom": "Cordon Hoco Type-C",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1246-cordon-hoco-type-c.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-249"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1247,
+    "nom": "Cordon Type-C/Type-C",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1247-cordon-type-c-type-c.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-250"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1248,
+    "nom": "Cordon Type-C/iPhone",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1248-cordon-type-c-iphone.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-251"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1249,
+    "nom": "Powerbank Calus 10500 mAh",
+    "categorie": "Téléphonie",
+    "image": "/images/produits/1249-powerbank-calus-10500-mah.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-252"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1250,
+    "nom": "Powerbank Ts 10000 mAh",
+    "categorie": "Téléphonie",
+    "image": "/images/produits/1250-powerbank-ts-10000-mah.webp",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-253"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1251,
+    "nom": "Laptop Stand",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1251-laptop-stand.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-254"
+    ],
+    "stock": 5,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1252,
-    "nom": "Powerbank Calus 10500 Ma",
-    "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "nom": "Pointeur Logitech",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1252-pointeur-logitech.jpg",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-256"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
   },
   {
     "id": 1253,
-    "nom": "Powerbank Ts 10000 Ma",
-    "categorie": "Téléphonie",
-    "image": null,
-    "imageType": "phone",
+    "nom": "Carte Son USB",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1253-carte-son-usb.jpg",
+    "imageType": "accessory",
     "prix": 0,
     "badge": null,
     "specs": {
       "État": "Neuf"
     },
-    "refs": [],
-    "stock": 1
+    "refs": [
+      "DB-257"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1254,
+    "nom": "Clé USB Calus 32 Go",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1254-cle-usb-calus-32-go.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-258"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1255,
+    "nom": "Clé USB Calus 64 Go",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1255-cle-usb-calus-64-go.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-259"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1256,
+    "nom": "Adaptateur Display/HDMI",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1256-adaptateur-display-hdmi.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-262"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1257,
+    "nom": "Baffle D7",
+    "categorie": "Multimédia",
+    "image": "/images/produits/1257-baffle-d7.jpg",
+    "imageType": "multimedia",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-263"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1258,
+    "nom": "Câble Réseau Sertit 10m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1258-cable-reseau-sertit-10m.png",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-264"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1259,
+    "nom": "Câble Réseau Sertit 1.5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1259-cable-reseau-sertit-1-5m.png",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-265"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1260,
+    "nom": "Câble Imprimante 3m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1260-cable-imprimante-3m.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-266"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1261,
+    "nom": "Câble Imprimante 1.5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1261-cable-imprimante-1-5m.png",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-267"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1262,
+    "nom": "Câble Imprimante 5m",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1262-cable-imprimante-5m.webp",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-268"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1263,
+    "nom": "Ecouteurs Y22",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1263-ecouteurs-y22.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-269"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1264,
+    "nom": "Câble Vidéo 3 En 3",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1264-cable-video-3-en-3.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-270"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1265,
+    "nom": "Câble 2.0 Hors Carton",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1265-cable-2-0-hors-carton.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-271"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1266,
+    "nom": "Câble 2.0 Avec Carton",
+    "categorie": "Câble/Vidéo",
+    "image": "/images/produits/1266-cable-2-0-avec-carton.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-272"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1267,
+    "nom": "Multiplicateur De Port USB 07 Port",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1267-multiplicateur-de-port-usb-07-port.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-273"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1268,
+    "nom": "Clavier Sans Fil Avec Souris",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1268-clavier-sans-fil-avec-souris.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-274"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1269,
+    "nom": "Dell Tapis Souris",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1269-dell-tapis-souris.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-275"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1270,
+    "nom": "Pochette Téléphone",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1270-pochette-telephone.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-276"
+    ],
+    "stock": 4,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1271,
+    "nom": "Chargeur Asus 3310",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1271-chargeur-asus-3310.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-277"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1272,
+    "nom": "Chargeur Asus Bout Carre",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1272-chargeur-asus-bout-carre.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-278"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1273,
+    "nom": "Chargeur HP Bout Escalier",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1273-chargeur-hp-bout-escalier.webp",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-279"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1274,
+    "nom": "Chargeur HP Bout Jaune",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1274-chargeur-hp-bout-jaune.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-280"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1275,
+    "nom": "Chargeur Ibm 16V",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1275-chargeur-ibm-16v.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-281"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1276,
+    "nom": "Chargeur MacBook L",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1276-chargeur-macbook-l.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-282"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1277,
+    "nom": "Chargeur 12V D'origine",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1277-chargeur-12v-d-origine.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-283"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1278,
+    "nom": "Papier Paint",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1278-papier-paint.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-284"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1279,
+    "nom": "Câble Data Set",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1279-cable-data-set.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-285"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1280,
+    "nom": "Clé USB Calus",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1280-cle-usb-calus.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-286",
+      "DB-298"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1281,
+    "nom": "Clé 32 Gigas Colis",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1281-cle-32-gigas-colis.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-287"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1282,
+    "nom": "Clé 16 Gigas Colis",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1282-cle-16-gigas-colis.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-288"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1283,
+    "nom": "D7 Mini Bafle",
+    "categorie": "Accessoire",
+    "image": "/images/produits/generique-accessory.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-289"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1284,
+    "nom": "4 Com Ps",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1284-4-com-ps.png",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-290"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1285,
+    "nom": "Calus Clé USB3",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1285-calus-cle-usb3.jpg",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-291"
+    ],
+    "stock": 3,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1286,
+    "nom": "Faster Clé USB",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1286-faster-cle-usb.png",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-292"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1287,
+    "nom": "Hoco Chargeur Carre iPhone",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1287-hoco-chargeur-carre-iphone.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-293"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1288,
+    "nom": "Cordon iPhone Hoco",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1288-cordon-iphone-hoco.jpg",
+    "imageType": "cable",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-294"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1289,
+    "nom": "Chargeur Laptop Universel",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1289-chargeur-laptop-universel.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-295"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1290,
+    "nom": "Chargeur Universel Laptop",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1290-chargeur-universel-laptop.jpg",
+    "imageType": "charger",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-296"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1291,
+    "nom": "Support TV LED",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1291-support-tv-led.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-297"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1292,
+    "nom": "Clé USB 4 Go Calus",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1292-cle-usb-4-go-calus.webp",
+    "imageType": "storage",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-299"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1293,
+    "nom": "Marge Sur Batterie H",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1293-marge-sur-batterie-h.jpg",
+    "imageType": "battery",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-300"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1294,
+    "nom": "Boitier iPhone Hoco",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1294-boitier-iphone-hoco.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-301"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1295,
+    "nom": "Marge Sur Afficheur",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1295-marge-sur-afficheur.png",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-302"
+    ],
+    "stock": 0,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1296,
+    "nom": "Como Star",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1296-como-star.jpg",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-303"
+    ],
+    "stock": 8,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1297,
+    "nom": "Casque Pg580",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1297-casque-pg580.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-304"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1298,
+    "nom": "Casque Chat",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1298-casque-chat.jpg",
+    "imageType": "headphone",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-305"
+    ],
+    "stock": 1,
+    "etat": "Neuf",
+    "source": "inventory.db"
+  },
+  {
+    "id": 1299,
+    "nom": "Ampoule Rechargeable New Emergency",
+    "categorie": "Accessoire",
+    "image": "/images/produits/1299-ampoule-rechargeable-new-emergency.webp",
+    "imageType": "accessory",
+    "prix": 0,
+    "badge": null,
+    "specs": {
+      "État": "Neuf"
+    },
+    "refs": [
+      "DB-306"
+    ],
+    "stock": 2,
+    "etat": "Neuf",
+    "source": "inventory.db"
   }
 ]

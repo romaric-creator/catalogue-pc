@@ -1,76 +1,157 @@
-import { WHATSAPP_NUMBER } from "../data/computers";
+import { AnimatePresence, motion } from "motion/react";
+import { MessageCircle, Minus, Plus, ShoppingBag, Trash2 } from "lucide-react";
+import ProductImage from "@/components/ProductImage";
+import { Button } from "@/components/ui/button";
+import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
+import { getCategoryMeta } from "@/lib/categories";
+import { cn, formatPrice } from "@/lib/utils";
+import { cartWhatsAppUrl } from "@/lib/whatsapp";
 
-function buildCartMessage(items) {
-  const lines = items.map(i => {
-    const prix = i.prix > 0 ? `${i.prix.toLocaleString("fr-FR")} FCFA` : "Prix sur demande";
-    return `  \u2022 ${i.nom} x${i.qty} \u2014 ${prix}`;
-  }).join("\n");
-  const total = items.reduce((s, i) => s + (i.prix * i.qty), 0);
-  const totalStr = total > 0 ? `\n\nTotal estimé : ${total.toLocaleString("fr-FR")} FCFA` : "";
-  return encodeURIComponent(`Bonjour,\n\nJe souhaite commander :\n\n${lines}${totalStr}\n\nMerci de confirmer la disponibilité.`);
-}
-
-export default function Cart({ items, onClose, onRemove, onUpdateQty }) {
-  const total = items.reduce((s, i) => s + (i.prix * i.qty), 0);
-  const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${buildCartMessage(items)}`;
+export default function Cart({ open, onOpenChange, items, onUpdateQty, onRemove, onClear, onBrowse }) {
+  const total = items.reduce((sum, item) => sum + (Number(item.prix) || 0) * item.qty, 0);
+  const totalCount = items.reduce((sum, item) => sum + item.qty, 0);
+  const hasQuotedItems = items.some((item) => !(item.prix > 0));
 
   return (
-    <>
-      <div className="cart-overlay" onClick={onClose} />
-      <div className="cart-drawer">
-        <div className="cart-header">
-          <span className="cart-title">Mon panier <span className="cart-count">({items.length})</span></span>
-          <button className="cart-close" onClick={onClose}>✕</button>
+    <Sheet open={open} onOpenChange={onOpenChange}>
+      <SheetContent side="right" className="gap-0 p-0">
+        <div className="shrink-0 border-b border-slate-100 px-5 pt-5 pr-16 pb-4">
+          <SheetTitle className="flex items-center gap-2 text-xl">
+            <ShoppingBag className="size-5 text-primary" />
+            Mon panier
+          </SheetTitle>
+          <SheetDescription className="mt-1">
+            {totalCount > 0
+              ? `${totalCount} article${totalCount > 1 ? "s" : ""} sélectionné${totalCount > 1 ? "s" : ""}`
+              : "Votre sélection de produits"}
+          </SheetDescription>
         </div>
 
         {items.length === 0 ? (
-          <div className="cart-empty">
-            <span>Votre panier est vide</span>
+          <div className="flex flex-1 flex-col items-center justify-center gap-4 px-8 text-center">
+            <div className="flex size-20 items-center justify-center rounded-3xl bg-gradient-to-br from-blue-50 to-indigo-100 text-primary ring-1 ring-blue-100">
+              <ShoppingBag className="size-9" />
+            </div>
+            <div>
+              <p className="font-display text-lg font-extrabold text-slate-900">Votre panier est vide</p>
+              <p className="mx-auto mt-1.5 max-w-xs text-sm leading-relaxed text-muted-foreground">
+                Parcourez le catalogue et ajoutez vos produits favoris pour nous envoyer votre commande sur WhatsApp.
+              </p>
+            </div>
+            <Button variant="gradient" size="lg" onClick={onBrowse} className="mt-1">
+              Découvrir le catalogue
+            </Button>
           </div>
         ) : (
           <>
-            <div className="cart-items">
-              {items.map(item => (
-                <div key={item.id} className="cart-item">
-                  <div className="cart-item-info">
-                    <div className="cart-item-name">{item.nom}</div>
-                    <div className="cart-item-price">
-                      {item.prix > 0 ? `${item.prix.toLocaleString("fr-FR")} FCFA` : "Sur demande"}
-                    </div>
-                  </div>
-                  <div className="cart-item-controls">
-                    <button className="qty-btn" onClick={() => onUpdateQty(item.id, item.qty - 1)}>−</button>
-                    <span className="qty-val">{item.qty}</span>
-                    <button className="qty-btn" onClick={() => onUpdateQty(item.id, item.qty + 1)}>+</button>
-                    <button className="remove-btn" onClick={() => onRemove(item.id)}>✕</button>
-                  </div>
-                </div>
-              ))}
+            <div className="no-scrollbar flex-1 space-y-3 overflow-y-auto bg-slate-50/60 px-5 py-4">
+              <AnimatePresence initial={false}>
+                {items.map((item) => {
+                  const meta = getCategoryMeta(item.categorie);
+                  return (
+                    <motion.div
+                      key={item.id}
+                      layout
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, x: 30 }}
+                      transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+                      className="flex gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xs"
+                    >
+                      <div
+                        className={cn(
+                          "flex size-[4.5rem] shrink-0 items-center justify-center rounded-xl bg-gradient-to-br p-2",
+                          meta.bg
+                        )}
+                      >
+                        <ProductImage type={item.imageType} image={item.image} alt={item.nom} />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-start justify-between gap-2">
+                          <p className="line-clamp-2 text-[13px] leading-snug font-bold text-slate-900">
+                            {item.nom}
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => onRemove(item.id)}
+                            aria-label={`Retirer ${item.nom} du panier`}
+                            className="-mt-0.5 -mr-0.5 flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-lg text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
+                          >
+                            <Trash2 className="size-4" />
+                          </button>
+                        </div>
+                        <p className="mt-0.5 text-[11px] font-medium text-slate-500">{item.categorie}</p>
+                        <div className="mt-2 flex items-center justify-between gap-2">
+                          <div className="flex items-center gap-0.5 rounded-lg bg-slate-100 p-0.5">
+                            <button
+                              type="button"
+                              onClick={() => onUpdateQty(item.id, item.qty - 1)}
+                              aria-label={`Diminuer la quantité de ${item.nom}`}
+                              className="flex size-6 cursor-pointer items-center justify-center rounded-md text-slate-600 transition-colors hover:bg-white hover:text-slate-900"
+                            >
+                              <Minus className="size-3.5" />
+                            </button>
+                            <span className="w-6 text-center text-xs font-bold text-slate-900">{item.qty}</span>
+                            <button
+                              type="button"
+                              onClick={() => onUpdateQty(item.id, item.qty + 1)}
+                              disabled={item.stock > 0 && item.qty >= item.stock}
+                              aria-label={`Augmenter la quantité de ${item.nom}`}
+                              className="flex size-6 cursor-pointer items-center justify-center rounded-md text-slate-600 transition-colors hover:bg-white hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-40"
+                            >
+                              <Plus className="size-3.5" />
+                            </button>
+                          </div>
+                          <span className="text-[13px] font-extrabold text-slate-900">
+                            {item.prix > 0 ? formatPrice(item.prix * item.qty) : "Sur devis"}
+                          </span>
+                        </div>
+                      </div>
+                    </motion.div>
+                  );
+                })}
+              </AnimatePresence>
+
+              <button
+                type="button"
+                onClick={onClear}
+                className="mx-auto flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold text-slate-500 transition-colors hover:bg-white hover:text-rose-600"
+              >
+                <Trash2 className="size-3.5" />
+                Vider le panier
+              </button>
             </div>
 
-            <div className="cart-footer">
+            <div className="shrink-0 space-y-3 border-t border-slate-200 bg-white px-5 pt-4 pb-5 shadow-[0_-8px_24px_-16px_rgba(15,23,42,0.18)]">
               {total > 0 && (
-                <div className="cart-total">
-                  <span>Total</span>
-                  <span className="cart-total-amount">{total.toLocaleString("fr-FR")} FCFA</span>
+                <div className="flex items-end justify-between">
+                  <div>
+                    <p className="text-[11px] font-semibold tracking-wide text-slate-400 uppercase">Total estimé</p>
+                    <p className="text-[11px] text-slate-400">Hors éventuels frais de livraison</p>
+                  </div>
+                  <p className="font-display text-2xl font-extrabold tracking-tight text-slate-900">
+                    {formatPrice(total)}
+                  </p>
                 </div>
               )}
-              <a
-                className="btn-checkout"
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={onClose}
-              >
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/>
-                </svg>
-                Commander via WhatsApp
-              </a>
+              {hasQuotedItems && (
+                <p className="rounded-xl bg-amber-50 px-3 py-2 text-[11px] leading-relaxed font-medium text-amber-800 ring-1 ring-amber-100">
+                  Certains articles sont à prix sur demande : le tarif exact vous sera confirmé sur WhatsApp.
+                </p>
+              )}
+              <Button variant="whatsapp" size="lg" asChild className="w-full">
+                <a href={cartWhatsAppUrl(items)} target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="size-[18px]" />
+                  Commander sur WhatsApp
+                </a>
+              </Button>
+              <p className="text-center text-[11px] text-slate-400">
+                Paiement à la livraison ou Mobile Money · Livraison partout au Bénin
+              </p>
             </div>
           </>
         )}
-      </div>
-    </>
+      </SheetContent>
+    </Sheet>
   );
 }
