@@ -1,84 +1,86 @@
-import { motion } from "motion/react";
+import { useEffect, useRef } from "react";
 import { ArrowRight } from "lucide-react";
+import { gsap } from "@/lib/gsap";
 import { getCategoryMeta } from "@/lib/categories";
 import { formatNumber } from "@/lib/utils";
 
 export default function CategoryShowcase({ categories, activeCategory, onSelect }) {
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    if (!categories.length) return;
+    const ctx = gsap.context(() => {
+      gsap.from("[data-cat-item]", {
+        opacity: 0,
+        y: 12,
+        duration: 0.4,
+        stagger: 0.025,
+        ease: "power2.out",
+        clearProps: "transform,opacity",
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: "top 85%",
+          once: true,
+        },
+      });
+    }, sectionRef);
+    return () => ctx.revert();
+  }, [categories.length]);
+
   if (!categories.length) return null;
 
   return (
-    <section id="categories" className="relative py-16 sm:py-20">
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"
-        >
-          <div className="max-w-xl">
-            <p className="text-xs font-bold tracking-[0.18em] text-primary uppercase">Nos rayons</p>
-            <h2 className="font-display mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-              Trouvez ce qu'il vous faut, par catégorie
+    <section ref={sectionRef} id="categories" className="py-8 sm:py-14">
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="text-xs font-medium tracking-wider text-neutral-500 uppercase">Catégories</p>
+            <h2 className="mt-1.5 text-xl font-semibold tracking-tight text-neutral-950 sm:text-2xl">
+              Parcourir par rayon
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              Du laptop professionnel aux petits accessoires du quotidien, parcourez nos rayons et affinez en un clic.
-            </p>
           </div>
-          {activeCategory && (
+          {activeCategory !== "Tous" && (
             <button
               type="button"
               onClick={() => onSelect("Tous")}
-              className="inline-flex w-fit cursor-pointer items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-600 shadow-xs transition-colors hover:border-primary/30 hover:text-primary"
+              className="inline-flex w-fit cursor-pointer items-center gap-1.5 text-xs font-medium text-neutral-600 transition-colors hover:text-neutral-950"
             >
-              Voir tout le catalogue
+              Tout afficher
               <ArrowRight className="size-3.5" />
             </button>
           )}
-        </motion.div>
+        </div>
 
-        <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-          {categories.map(({ name, count }, index) => {
+        <div className="no-scrollbar -mx-4 mt-4 flex snap-x gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:mt-6 sm:grid sm:grid-cols-3 sm:gap-2.5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-6">
+          {categories.map(({ name, count }) => {
             const meta = getCategoryMeta(name);
             const Icon = meta.icon;
             const active = activeCategory === name;
             return (
-              <motion.button
+              <button
                 key={name}
+                data-cat-item
                 type="button"
                 onClick={() => onSelect(active ? "Tous" : name)}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-40px" }}
-                transition={{ duration: 0.35, delay: Math.min(index * 0.03, 0.3) }}
-                whileHover={{ y: -3 }}
-                whileTap={{ scale: 0.98 }}
                 aria-pressed={active}
-                className={`group relative flex cursor-pointer flex-col items-start gap-3 rounded-2xl border p-4 text-left shadow-xs transition-colors duration-200 ${
+                className={`group flex min-w-[132px] shrink-0 snap-start cursor-pointer flex-col items-start gap-2 rounded-xl border p-3 text-left transition-colors sm:min-w-0 sm:gap-2.5 sm:p-3.5 ${
                   active
-                    ? "border-primary/50 bg-blue-50/70 ring-2 ring-primary/20"
-                    : "border-slate-200/80 bg-white hover:border-primary/30 hover:shadow-md hover:shadow-slate-900/5"
+                    ? "border-neutral-900 bg-neutral-900 text-white"
+                    : "border-neutral-200/80 bg-white text-neutral-900 hover:border-neutral-300 hover:bg-neutral-50"
                 }`}
               >
-                <span
-                  className={`flex size-11 items-center justify-center rounded-xl bg-gradient-to-br text-white shadow-md ${meta.tile}`}
-                >
-                  <Icon className="size-5" />
-                </span>
-                <span className="flex flex-col gap-0.5">
-                  <span className="text-sm leading-tight font-bold text-slate-900">{name}</span>
-                  <span className="text-[11px] font-medium text-slate-500">
+                <Icon
+                  className={`size-4 transition-colors ${
+                    active ? "text-neutral-200" : "text-neutral-500 group-hover:text-neutral-900"
+                  }`}
+                />
+                <span className="flex flex-col">
+                  <span className="text-sm font-medium leading-tight">{name}</span>
+                  <span className={`mt-0.5 text-[11px] ${active ? "text-neutral-300" : "text-neutral-500"}`}>
                     {formatNumber(count)} produit{count > 1 ? "s" : ""}
                   </span>
                 </span>
-                <span
-                  className={`absolute top-4 right-4 flex size-6 items-center justify-center rounded-full text-slate-400 transition-all duration-200 ${
-                    active ? "bg-primary text-white" : "bg-slate-50 opacity-0 group-hover:opacity-100"
-                  }`}
-                >
-                  <ArrowRight className="size-3.5" />
-                </span>
-              </motion.button>
+              </button>
             );
           })}
         </div>

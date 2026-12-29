@@ -1,20 +1,21 @@
-import { useEffect, useMemo, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
-import { ChevronDown, MessageCircle, PackageSearch, RotateCcw, SearchX } from "lucide-react";
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
+import { ArrowUp, ChevronDown, MessageCircle, RotateCcw, SearchX, X } from "lucide-react";
 import { Toaster, toast } from "sonner";
-import AdminForm from "@/components/AdminForm";
-import Cart from "@/components/Cart";
+import { gsap } from "@/lib/gsap";
 import CategoryShowcase from "@/components/CategoryShowcase";
 import Filters from "@/components/Filters";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ProductCard from "@/components/ProductCard";
-import ProductDialog from "@/components/ProductDialog";
 import { Button } from "@/components/ui/button";
 import { computers } from "@/data/computers";
 import { contactWhatsAppUrl } from "@/lib/whatsapp";
 import { formatNumber, formatPrice, normalizeText } from "@/lib/utils";
+
+const AdminForm = lazy(() => import("@/components/AdminForm"));
+const Cart = lazy(() => import("@/components/Cart"));
+const ProductDialog = lazy(() => import("@/components/ProductDialog"));
 
 const PAGE_SIZE = 24;
 const CART_KEY = "flexystore-cart-v1";
@@ -58,23 +59,19 @@ function scrollToCatalogue() {
 
 function EmptyState({ onReset }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 12 }}
-      animate={{ opacity: 1, y: 0 }}
-      className="mt-8 flex flex-col items-center justify-center rounded-3xl border border-dashed border-slate-300 bg-slate-50/70 px-6 py-16 text-center"
-    >
-      <div className="flex size-16 items-center justify-center rounded-2xl bg-white text-slate-400 shadow-sm ring-1 ring-slate-200">
-        <SearchX className="size-7" />
+    <div className="mt-8 flex flex-col items-center justify-center rounded-xl border border-dashed border-neutral-300 bg-neutral-50/70 px-6 py-16 text-center">
+      <div className="flex size-12 items-center justify-center rounded-lg border border-neutral-200 bg-white text-neutral-400">
+        <SearchX className="size-5" />
       </div>
-      <h3 className="font-display mt-4 text-lg font-extrabold text-slate-900">Aucun produit trouvé</h3>
-      <p className="mt-1.5 max-w-sm text-sm leading-relaxed text-muted-foreground">
+      <h3 className="mt-4 text-base font-semibold text-neutral-950">Aucun produit trouvé</h3>
+      <p className="mt-1 max-w-sm text-xs leading-relaxed text-neutral-500">
         Essayez un autre mot-clé ou réinitialisez les filtres pour parcourir tout le catalogue.
       </p>
-      <Button variant="outline" className="mt-5" onClick={onReset}>
-        <RotateCcw className="size-4" />
+      <Button variant="outline" size="sm" className="mt-5" onClick={onReset}>
+        <RotateCcw className="size-3.5" />
         Réinitialiser les filtres
       </Button>
-    </motion.div>
+    </div>
   );
 }
 
@@ -89,6 +86,9 @@ export default function App() {
   const [cartOpen, setCartOpen] = useState(false);
   const [adminOpen, setAdminOpen] = useState(false);
   const [selectedId, setSelectedId] = useState(null);
+  const [showTop, setShowTop] = useState(false);
+  const gridRef = useRef(null);
+  const prevAnimStateRef = useRef({ filterKey: "", count: 0 });
 
   useEffect(() => {
     let cancelled = false;
@@ -117,8 +117,12 @@ export default function App() {
   }, [cart]);
 
   useEffect(() => {
-    setVisibleCount(PAGE_SIZE);
-  }, [search, category, sort, inStockOnly]);
+    function onScroll() {
+      setShowTop(window.scrollY > 500);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const productMap = useMemo(() => new Map(products.map((product) => [product.id, product])), [products]);
 
@@ -192,6 +196,35 @@ export default function App() {
 
   const visible = filtered.slice(0, visibleCount);
   const remaining = filtered.length - visible.length;
+  const filterKey = `${category}|${sort}|${inStockOnly}|${search}`;
+
+  useEffect(() => {
+    if (!gridRef.current || visible.length === 0) {
+      prevAnimStateRef.current = { filterKey, count: 0 };
+      return;
+    }
+
+    const prev = prevAnimStateRef.current;
+    const isSameFilter = prev.filterKey === filterKey;
+    const startIdx = isSameFilter && visible.length > prev.count ? prev.count : 0;
+    prevAnimStateRef.current = { filterKey, count: visible.length };
+
+    const cards = Array.from(gridRef.current.querySelectorAll("[data-product-card]"));
+    const targets = cards.slice(startIdx);
+    if (targets.length === 0) return;
+
+    const ctx = gsap.context(() => {
+      gsap.from(targets, {
+        opacity: 0,
+        y: 10,
+        duration: 0.32,
+        stagger: { each: 0.02, from: "start" },
+        ease: "power2.out",
+        clearProps: "transform,opacity",
+      });
+    }, gridRef);
+    return () => ctx.revert();
+  }, [filterKey, visible.length]);
 
   const cartItems = useMemo(
     () =>
@@ -250,9 +283,30 @@ export default function App() {
     toast("Panier vidé");
   }
 
+  function handleSearch(value) {
+    setSearch(value);
+    setVisibleCount(PAGE_SIZE);
+  }
+
+  function handleCategory(value) {
+    setCategory(value);
+    setVisibleCount(PAGE_SIZE);
+  }
+
+  function handleSort(value) {
+    setSort(value);
+    setVisibleCount(PAGE_SIZE);
+  }
+
+  function handleInStockOnly(value) {
+    setInStockOnly(value);
+    setVisibleCount(PAGE_SIZE);
+  }
+
   function selectCategory(name) {
     setCategory(name);
     setSearch("");
+    setVisibleCount(PAGE_SIZE);
     scrollToCatalogue();
   }
 
@@ -261,6 +315,7 @@ export default function App() {
     setCategory("Tous");
     setSort("pertinence");
     setInStockOnly(false);
+    setVisibleCount(PAGE_SIZE);
   }
 
   function handleBrowseFromCart() {
@@ -273,7 +328,7 @@ export default function App() {
       <Header
         cartCount={cartCount}
         search={search}
-        onSearch={setSearch}
+        onSearch={handleSearch}
         onOpenCart={() => setCartOpen(true)}
       />
 
@@ -288,63 +343,89 @@ export default function App() {
 
         <section
           id="catalogue"
-          className="scroll-mt-20 border-y border-slate-200/60 bg-white/80 py-12 sm:py-16"
+          className="scroll-mt-20 border-t border-neutral-200/80 bg-neutral-50/50 py-12 sm:py-16"
         >
-          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-              <div className="max-w-2xl">
-                <p className="text-xs font-bold tracking-[0.18em] text-primary uppercase">Le catalogue</p>
-                <h2 className="font-display mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-                  Notre sélection high-tech
+          <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="text-xs font-medium tracking-wider text-neutral-500 uppercase">Catalogue</p>
+                <h2 className="mt-1.5 text-xl font-semibold tracking-tight text-neutral-950 sm:text-2xl">
+                  Tous les produits
                 </h2>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Laptops, tablettes, accessoires et bien plus : comparez, ajoutez à votre panier et
-                  commandez directement sur WhatsApp.
-                </p>
               </div>
-              <div className="flex w-fit shrink-0 items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-xs">
-                <PackageSearch className="size-4 text-primary" />
+              <p className="text-xs font-medium text-neutral-500">
                 {formatNumber(filtered.length)} produit{filtered.length > 1 ? "s" : ""}
-                {filtered.length !== products.length && (
-                  <span className="font-medium text-slate-400">sur {formatNumber(products.length)}</span>
-                )}
-              </div>
+                {filtered.length !== products.length && ` sur ${formatNumber(products.length)}`}
+              </p>
             </div>
 
             <div className="mt-6">
               <Filters
                 search={search}
-                onSearch={setSearch}
+                onSearch={handleSearch}
                 category={category}
-                onCategory={setCategory}
+                onCategory={handleCategory}
                 categories={categories}
                 sort={sort}
-                onSort={setSort}
+                onSort={handleSort}
                 inStockOnly={inStockOnly}
-                onInStockOnly={setInStockOnly}
+                onInStockOnly={handleInStockOnly}
                 onReset={handleReset}
               />
             </div>
+
+            {(search || category !== "Tous" || inStockOnly) && (
+              <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                {category !== "Tous" && (
+                  <button
+                    type="button"
+                    onClick={() => handleCategory("Tous")}
+                    className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-neutral-200 bg-white px-2.5 py-1 font-medium text-neutral-700 hover:border-neutral-300"
+                  >
+                    Catégorie : {category}
+                    <X className="size-3 text-neutral-400" />
+                  </button>
+                )}
+                {search && (
+                  <button
+                    type="button"
+                    onClick={() => handleSearch("")}
+                    className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-neutral-200 bg-white px-2.5 py-1 font-medium text-neutral-700 hover:border-neutral-300"
+                  >
+                    « {search} »
+                    <X className="size-3 text-neutral-400" />
+                  </button>
+                )}
+                {inStockOnly && (
+                  <button
+                    type="button"
+                    onClick={() => handleInStockOnly(false)}
+                    className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-neutral-200 bg-white px-2.5 py-1 font-medium text-neutral-700 hover:border-neutral-300"
+                  >
+                    En stock uniquement
+                    <X className="size-3 text-neutral-400" />
+                  </button>
+                )}
+              </div>
+            )}
 
             {filtered.length === 0 ? (
               <EmptyState onReset={handleReset} />
             ) : (
               <>
-                <motion.div
-                  layout
-                  className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4"
+                <div
+                  ref={gridRef}
+                  className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-6 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4"
                 >
-                  <AnimatePresence mode="popLayout" initial={false}>
-                    {visible.map((product) => (
-                      <ProductCard
-                        key={product.id}
-                        pc={product}
-                        onView={(pc) => setSelectedId(pc.id)}
-                        onAdd={addToCart}
-                      />
-                    ))}
-                  </AnimatePresence>
-                </motion.div>
+                  {visible.map((product) => (
+                    <ProductCard
+                      key={product.id}
+                      pc={product}
+                      onView={(pc) => setSelectedId(pc.id)}
+                      onAdd={addToCart}
+                    />
+                  ))}
+                </div>
 
                 <div className="mt-10 flex flex-col items-center gap-3">
                   {remaining > 0 ? (
@@ -352,18 +433,15 @@ export default function App() {
                       variant="outline"
                       size="lg"
                       onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
-                      className="min-w-64 rounded-2xl border-slate-300 bg-white px-7 font-bold hover:border-primary/40"
+                      className="min-w-56 bg-white"
                     >
-                      Afficher plus de produits
-                      <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[11px] font-bold text-primary">
-                        {formatNumber(remaining)} restants
-                      </span>
+                      Afficher plus ({formatNumber(remaining)} restants)
                       <ChevronDown className="size-4" />
                     </Button>
                   ) : (
-                    <p className="text-xs font-medium text-slate-400">
-                      Fin du catalogue · {formatNumber(filtered.length)} produit
-                      {filtered.length > 1 ? "s" : ""} affiché{filtered.length > 1 ? "s" : ""}
+                    <p className="text-xs text-neutral-400">
+                      {formatNumber(filtered.length)} produit{filtered.length > 1 ? "s" : ""} affiché
+                      {filtered.length > 1 ? "s" : ""}
                     </p>
                   )}
                 </div>
@@ -378,38 +456,54 @@ export default function App() {
         onSelectCategory={selectCategory}
       />
 
-      <ProductDialog
-        pc={selected}
-        open={!!selected}
-        onOpenChange={(open) => !open && setSelectedId(null)}
-        onAdd={addToCart}
-      />
+      <Suspense fallback={null}>
+        {selected && (
+          <ProductDialog
+            pc={selected}
+            open={!!selected}
+            onOpenChange={(open) => !open && setSelectedId(null)}
+            onAdd={addToCart}
+          />
+        )}
 
-      <Cart
-        open={cartOpen}
-        onOpenChange={setCartOpen}
-        items={cartItems}
-        onUpdateQty={updateQty}
-        onRemove={removeFromCart}
-        onClear={clearCart}
-        onBrowse={handleBrowseFromCart}
-      />
+        {cartOpen && (
+          <Cart
+            open={cartOpen}
+            onOpenChange={setCartOpen}
+            items={cartItems}
+            onUpdateQty={updateQty}
+            onRemove={removeFromCart}
+            onClear={clearCart}
+            onBrowse={handleBrowseFromCart}
+          />
+        )}
 
-      <AdminForm open={adminOpen} onOpenChange={setAdminOpen} onSaved={setProducts} />
+        {adminOpen && (
+          <AdminForm open={adminOpen} onOpenChange={setAdminOpen} onSaved={setProducts} />
+        )}
+      </Suspense>
 
-      <a
-        href={contactWhatsAppUrl()}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Contacter FlexyStore sur WhatsApp"
-        className="group fixed right-5 bottom-5 z-30 flex size-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-xl shadow-emerald-700/35 ring-4 ring-white/70 transition-transform duration-200 hover:scale-105 active:scale-95"
-      >
-        <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-whatsapp opacity-20 [animation-duration:2.5s]" />
-        <MessageCircle className="size-6" />
-        <span className="pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap rounded-lg bg-slate-900 px-2.5 py-1.5 text-xs font-semibold text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100 sm:block">
-          Besoin d'aide ? Écrivez-nous
-        </span>
-      </a>
+      <div className="fixed right-4 bottom-4 z-30 flex items-center gap-2 sm:right-5 sm:bottom-5">
+        {showTop && (
+          <button
+            type="button"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            aria-label="Remonter en haut de la page"
+            className="flex size-11 cursor-pointer items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-700 shadow-md transition-colors hover:border-neutral-300 hover:bg-neutral-50"
+          >
+            <ArrowUp className="size-4" />
+          </button>
+        )}
+        <a
+          href={contactWhatsAppUrl()}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Contacter FlexyStore sur WhatsApp"
+          className="flex size-12 items-center justify-center rounded-full border border-neutral-200 bg-white text-whatsapp shadow-md transition-colors hover:border-neutral-300 hover:bg-neutral-50"
+        >
+          <MessageCircle className="size-5" />
+        </a>
+      </div>
 
       <Toaster
         position="bottom-center"

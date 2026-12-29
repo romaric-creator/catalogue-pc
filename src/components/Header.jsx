@@ -1,12 +1,13 @@
 import { useEffect, useRef } from "react";
-import { motion } from "motion/react";
-import { Laptop, MessageCircle, Search, ShieldCheck, ShoppingBag, Truck, Wallet, X } from "lucide-react";
+import { MessageCircle, Search, ShoppingBag, X } from "lucide-react";
+import { gsap } from "@/lib/gsap";
 import { Button } from "@/components/ui/button";
 import { contactWhatsAppUrl } from "@/lib/whatsapp";
 
 export default function Header({ cartCount, search, onSearch, onOpenCart }) {
   const inputRef = useRef(null);
   const mobileInputRef = useRef(null);
+  const badgeRef = useRef(null);
 
   useEffect(() => {
     function onKeyDown(event) {
@@ -23,6 +24,15 @@ export default function Header({ cartCount, search, onSearch, onOpenCart }) {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
 
+  useEffect(() => {
+    if (!badgeRef.current) return;
+    gsap.fromTo(
+      badgeRef.current,
+      { scale: 0.85, opacity: 0.7 },
+      { scale: 1, opacity: 1, duration: 0.25, ease: "power2.out", clearProps: "transform" }
+    );
+  }, [cartCount]);
+
   function scrollToCatalogue(event) {
     event.preventDefault();
     document.getElementById("catalogue")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -37,74 +47,58 @@ export default function Header({ cartCount, search, onSearch, onOpenCart }) {
 
   return (
     <>
-      <div className="bg-navy text-slate-300">
-        <div className="mx-auto flex h-9 w-full max-w-7xl items-center justify-between gap-4 px-4 text-[11px] font-medium sm:px-6 lg:px-8">
-          <div className="flex min-w-0 items-center gap-5">
-            <span className="flex items-center gap-1.5 whitespace-nowrap">
-              <Truck className="size-3.5 text-sky-400" />
-              Livraison partout au Bénin
-            </span>
-            <span className="hidden items-center gap-1.5 whitespace-nowrap sm:flex">
-              <ShieldCheck className="size-3.5 text-emerald-400" />
-              Garantie incluse
-            </span>
-            <span className="hidden items-center gap-1.5 whitespace-nowrap lg:flex">
-              <Wallet className="size-3.5 text-amber-300" />
-              Paiement à la livraison
-            </span>
+      <div className="hidden border-b border-neutral-200/80 bg-neutral-50 text-neutral-500 sm:block">
+        <div className="mx-auto flex h-8 w-full max-w-6xl items-center justify-between gap-4 px-4 text-[11px] sm:px-6 lg:px-8">
+          <div className="flex items-center gap-4">
+            <span>Livraison partout au Cameroun</span>
+            <span className="hidden text-neutral-300 sm:inline">·</span>
+            <span className="hidden sm:inline">Garantie incluse</span>
+            <span className="hidden text-neutral-300 md:inline">·</span>
+            <span className="hidden md:inline">Paiement à la livraison</span>
           </div>
           <a
             href={contactWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex shrink-0 items-center gap-1.5 whitespace-nowrap text-emerald-300 transition-colors hover:text-emerald-200"
+            className="flex shrink-0 items-center gap-1.5 font-medium text-neutral-700 transition-colors hover:text-neutral-950"
           >
-            <MessageCircle className="size-3.5" />
-            Commander sur WhatsApp
+            <MessageCircle className="size-3.5 text-whatsapp" />
+            WhatsApp
           </a>
         </div>
       </div>
 
-      <header className="sticky top-0 z-40 border-b border-slate-200/70 bg-white/80 backdrop-blur-xl">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-16 items-center gap-3 lg:gap-6">
-            <a href="#top" className="group flex shrink-0 items-center gap-2.5" aria-label="FlexyStore — Accueil">
-              <span className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-violet-600 text-white shadow-lg shadow-blue-600/25 transition-transform duration-300 group-hover:scale-105">
-                <Laptop className="size-5" />
-              </span>
-              <span className="flex flex-col leading-none">
-                <span className="font-display text-[1.15rem] font-extrabold tracking-tight text-slate-900">
-                  Flexy<span className="text-gradient-dark">Store</span>
-                </span>
-                <span className="mt-1 hidden text-[9px] font-semibold tracking-[0.18em] text-slate-400 uppercase sm:block">
-                  Informatique &amp; High-Tech
-                </span>
-              </span>
+      <header className="sticky top-0 z-40 border-b border-neutral-200/80 bg-white/90 backdrop-blur-md">
+        <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="flex h-14 items-center gap-4 sm:h-16">
+            <a href="#top" className="flex shrink-0 items-baseline gap-2" aria-label="FlexyStore — Accueil">
+              <span className="text-lg font-semibold tracking-tight text-neutral-950">FlexyStore</span>
+              <span className="hidden text-[11px] text-neutral-400 sm:inline">Cameroun</span>
             </a>
 
             <form role="search" onSubmit={scrollToCatalogue} className="hidden flex-1 justify-center md:flex">
-              <div className="relative w-full max-w-xl">
-                <Search className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-slate-400" />
+              <div className="relative w-full max-w-md">
+                <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-neutral-400" />
                 <input
                   ref={inputRef}
                   type="search"
                   value={search}
                   onChange={(event) => handleChange(event.target.value)}
-                  placeholder="Rechercher un laptop, un accessoire, une marque…"
+                  placeholder="Rechercher un produit, une marque…"
                   aria-label="Rechercher un produit"
-                  className="h-11 w-full rounded-2xl border border-slate-200 bg-slate-50/80 pr-16 pl-10 text-sm text-slate-900 shadow-xs transition-all outline-none placeholder:text-slate-400 focus:border-primary/40 focus:bg-white focus:ring-[3px] focus:ring-primary/15 [&::-webkit-search-cancel-button]:hidden"
+                  className="h-9 w-full rounded-lg border border-neutral-200 bg-neutral-50 pr-14 pl-9 text-sm text-neutral-900 transition-colors outline-none placeholder:text-neutral-400 focus:border-neutral-400 focus:bg-white [&::-webkit-search-cancel-button]:hidden"
                 />
                 {search ? (
                   <button
                     type="button"
                     onClick={() => onSearch("")}
-                    className="absolute top-1/2 right-3 flex size-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-slate-200 text-slate-500 transition-colors hover:bg-slate-300 hover:text-slate-800"
+                    className="absolute top-1/2 right-2.5 flex size-5 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full text-neutral-400 transition-colors hover:bg-neutral-200 hover:text-neutral-800"
                     aria-label="Effacer la recherche"
                   >
                     <X className="size-3.5" />
                   </button>
                 ) : (
-                  <kbd className="pointer-events-none absolute top-1/2 right-3 hidden -translate-y-1/2 items-center gap-0.5 rounded-md border border-slate-200 bg-white px-1.5 py-0.5 text-[10px] font-semibold text-slate-400 lg:flex">
+                  <kbd className="pointer-events-none absolute top-1/2 right-2.5 hidden -translate-y-1/2 rounded border border-neutral-200 bg-white px-1.5 py-0.5 text-[10px] font-medium text-neutral-400 lg:inline-block">
                     Ctrl K
                   </kbd>
                 )}
@@ -112,35 +106,22 @@ export default function Header({ cartCount, search, onSearch, onOpenCart }) {
             </form>
 
             <div className="ml-auto flex items-center gap-2">
-              <Button
-                variant="ghost"
-                size="icon"
-                asChild
-                className="hidden text-emerald-600 hover:bg-emerald-50 hover:text-emerald-700 sm:inline-flex"
-              >
-                <a href={contactWhatsAppUrl()} target="_blank" rel="noopener noreferrer" aria-label="Commander sur WhatsApp">
-                  <MessageCircle className="size-[18px]" />
-                </a>
-              </Button>
-              <Button variant="dark" className="h-11 gap-2 rounded-xl px-4" onClick={onOpenCart}>
-                <ShoppingBag className="size-[18px]" />
-                <span className="hidden sm:inline">Panier</span>
-                <motion.span
-                  key={cartCount}
-                  initial={{ scale: 0.4, opacity: 0 }}
-                  animate={{ scale: 1, opacity: 1 }}
-                  transition={{ type: "spring", stiffness: 500, damping: 22 }}
-                  className="flex min-w-5 items-center justify-center rounded-full bg-primary px-1.5 py-0.5 text-[11px] leading-none font-bold text-white"
+              <Button variant="outline" className="h-9 gap-2 rounded-lg px-3.5" onClick={onOpenCart}>
+                <ShoppingBag className="size-4 text-neutral-700" />
+                <span className="hidden text-xs font-medium sm:inline">Panier</span>
+                <span
+                  ref={badgeRef}
+                  className="inline-flex min-w-5 items-center justify-center rounded-full bg-neutral-900 px-1.5 py-0.5 text-[11px] leading-none font-medium text-white"
                 >
                   {cartCount}
-                </motion.span>
+                </span>
               </Button>
             </div>
           </div>
 
-          <form role="search" onSubmit={scrollToCatalogue} className="pb-3 md:hidden">
+          <form role="search" onSubmit={scrollToCatalogue} className="pb-2.5 md:hidden">
             <div className="relative">
-              <Search className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-slate-400" />
+              <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-neutral-400" />
               <input
                 ref={mobileInputRef}
                 type="search"
@@ -148,13 +129,13 @@ export default function Header({ cartCount, search, onSearch, onOpenCart }) {
                 onChange={(event) => handleChange(event.target.value)}
                 placeholder="Rechercher un produit…"
                 aria-label="Rechercher un produit"
-                className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pr-9 pl-10 text-sm outline-none placeholder:text-slate-400 focus:border-primary/40 focus:bg-white focus:ring-[3px] focus:ring-primary/15 [&::-webkit-search-cancel-button]:hidden"
+                className="h-10 w-full rounded-lg border border-neutral-200 bg-neutral-50 pr-9 pl-9 text-base outline-none placeholder:text-neutral-400 focus:border-neutral-400 focus:bg-white sm:text-sm [&::-webkit-search-cancel-button]:hidden"
               />
               {search && (
                 <button
                   type="button"
                   onClick={() => onSearch("")}
-                  className="absolute top-1/2 right-2.5 flex size-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-slate-200 text-slate-500"
+                  className="absolute top-1/2 right-2.5 flex size-5 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full text-neutral-400"
                   aria-label="Effacer la recherche"
                 >
                   <X className="size-3.5" />

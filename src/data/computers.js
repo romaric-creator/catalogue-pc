@@ -1,6 +1,6 @@
 import productsData from "../../data/products.json";
 
-export const WHATSAPP_NUMBER = "22912345678"; // remplace par ton numero (avec indicatif, sans +)
+export const WHATSAPP_NUMBER = "237600000000"; // remplace par ton numero Cameroun (237..., sans +)
 
 export const computers = productsData;
 
